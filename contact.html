@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Contact & Booking | Sadvichar General Hospital and Nursing Home</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Sadvichar General Hospital and Nursing Home for appointments, emergency care, or diagnostics. Book a visit or call us at 098255 15757.">
+  <meta name="keywords" content "Sadvichar General Hospital, Nursing Home, Bhavnagar, contact, booking, emergency care">
+  <link rel="canonical" href="https://sadvicharhospital.com/contact.html">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Contact & Booking | Sadvichar General Hospital and Nursing Home">
+  <meta property="og:description" content="Compassionate care, closer to home. Get in touch for appointments, emergency services, or diagnostics.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://sadvicharhospital.com/contact.html">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CDN with design tokens -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: "#1e4d2b",
+            secondary: "#2d6a4f",
+            accent: "#ff6b35",
+            surface: "#f8fafc",
+            ink: "#0f172a"
+          },
+          fontFamily: {
+            heading: ["Fraunces", "serif"],
+            sans: ["Plus Jakarta Sans", "sans-serif"]
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="overflow-x-hidden">
+
+  <!-- ========================= STICKY HEADER ========================= -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-sm border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 items-center justify-between flex flex-col sm:flex-row">
+      <!-- Brand Mark -->
+      <div class="flex items-center gap-2">
+        <!-- Inline SVG icon (compact) -->
+        <svg class="h-6 w-6 text-primary" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+        </svg>
+        <h1 class="text-2xl sm:text-3xl font-bold tracking-tight font-heading text-primary">Sadvichar General Hospital and Nursing Home</h1>
+      </div>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden sm:block flex items-center gap-8">
+        <a href="index.html" class="text-slate-600 hover:text-primary transition-colors">Home</a>
+        <a href="about.html" class="text-slate-600 hover:text-primary transition-colors">About</a>
+        <a href="services.html" class="text-slate-600 hover:text-primary transition-colors">Services</a>
+        <a href="reviews.html" class="text-slate-600 hover:text-primary transition-colors">Reviews</a>
+        <a href="contact.html" class="text-primary font-medium">Contact</a>
+      </nav>
+
+      <!-- Right CTA -->
+      <div class="flex items-center gap-3">
+        <a href="tel:098255 15757" class="inline-flex items-center px-4 py-2 border border-primary text-primary text-sm font-medium rounded-full hover:bg-primary/5 transition-all">
+          <svg class="h-4 w-4 mr-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9L21 9l.91-.01zM4.11 2a2 2 0 0 0-2 2.08 19.79 19.79 0 0 0-8.63 3.07 19.5 19.5 0 0 0-6 6 19.79 19.79 0 0 0-3.07 8.67A2 2 0 0 0 2 22h3a2 2 0 0 0 2-1.72 12.84 12.84 0 0 0 .7-2.81 2 2 0 0 1-.45-2.11L21 15.91 9 9.01l-.91.01z"/>
+          </svg>
+          Call Now
+        </a>
+        <a href="contact.html" class="inline-flex items-center px-4 py-2 bg-primary text-white text-sm font-medium rounded-full hover:bg-primary/90 transition-all">
+          <svg class="h-4 w-4 mr-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+            <circle cx="9" cy="7" r="4"/>
+            <path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/>
+          </svg>
+          Book Visit
+        </a>
+      </div>
+    </div>
+
+    <!-- Mobile Hamburger -->
+    <button id="mobileMenuBtn" class="sm:hidden flex items-center gap-2 p-2" aria-controls="mobileMenu" aria-expanded="false">
+      <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M3 12l2-2m0 0l7-7 7 7M5 10l2-2m0 0l7-7 7 7M9 8l2-2m0 0l7-7 7 7"/>
+      </svg>
+      Menu
+    </button>
+  </header>
+
+  <!-- ========================= MOBILE DRAWER ========================= -->
+  <div id="mobileMenu" class="fixed inset-0 z-40 bg-white hidden transform translate-x-full sm:translate-x-0 transition-transform duration-300">
+    <div class="flex flex-col h-full p-6 pt-14 gap-8">
+      <a href="index.html" class="text-xl font-bold text-primary hover:text-accent transition-colors">Home</a>
+      <a href="about.html" class="text-xl hover:text-accent transition-colors">About</a>
+      <a href="services.html" class="text-xl hover:text-accent transition-colors">Services</a>
+      <a href="reviews.html" class="text-xl hover:text-accent transition-colors">Reviews</a>
+      <a href="contact.html" class="text-xl font-medium text-primary">Contact</a>
+      <div class="pt-4 border-t border-slate-200">
+        <a href="tel:098255 15757" class="text-primary text-lg font-medium inline-block">Call Now: 098255 15757</a>
+        <a href="https://wa.me/919825515757" class="text-accent text-lg hover:text-primary inline-block">WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================= HERO SECTION ========================= -->
+  <section class="pt-20 pb-12 md:pb-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-12 items-center">
+        <div>
+          <p class="text-sm uppercase tracking-widest text-accent mb-4">Get in Touch</p>
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight font-heading text-primary mb-6">
+            Compassionate care,<br>closer to home
+          </h1>
+          <p class="text-lg sm:text-xl text-slate-600 mb-6 max-w-xl">
+            Have questions or need to book an appointment? Reach out to us through your preferred method.
+          </p>
+          <div class="space-y-3">
+            <a href="tel:098255 15757" class="inline-flex items-center px-5 py-3 bg-primary text-white text-base font-medium rounded-full hover:bg-primary/90 transition-all">
+              <svg class="h-5 w-5 mr-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9L21 9l.91-.01zM4.11 2a2 2 0 0 0-2 2.08 19.79 19.79 0 0 0-8.63 3.07 19.5 19.5 0 0 0-6 6 19.79 19.79 0 0 0-3.07 8.67A2 2 0 0 0 2 22h3a2 2 0 0 1 2-1.72 12.84 12.84 0 0 0 .7-2.81 2 2 0 0 1-.45-2.11L21 15.91 9 9.01l-.91.01z"/>
+              </svg>
+              Call: 098255 15757
+            </a>
+            <a href="https://wa.me/919825515757" class="inline-flex items-center px-5 py-3 bg-accent/10 text-accent text-base font-medium rounded-full hover:bg-accent/20 transition-all">
+              <svg class="h-5 w-5 mr-2" viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke="currentColor">
+                <path d="M18.48 11.53a5.995 5.995 0 0 1-1.23-.57 5.989 5.989 0 0 1-.66-1.25c.03-.31.05-.62.05-.94 0-1.61-.83-2.96-2.03-3.63-.96-.56-1.29-.37-1.68.18-.35.52-.69 1.06-.89 1.81-.18 1.48-.87 3.67-2.04 4.48-.46.53-.92.87-1.42 1.05-.06.02-.12.03-.18.03-.35 0-.71-.03-1.02-.08a13.977 13.977 0 0 0 1.58 3.08 13.918 13.918 0 0 0 6.1 0 13.971 13.971 0 0 0 1.57-3.07 13.934 13.934 0 0 0-.17-1.02 13.968 13.968 0 0 0-.76-.78 13.956 13.956 0 0 0-1.06-.56c-.26-.17-.52-.25-.78-.25-.26 0-.52.08-.78.25a12.02 12.02 0 0 0-.76.77 12.049 12.049 0 0 0-.06 1.02 12.048 12.048 0 0 0 1.56 3.07z"/>
+                <path d="M15 13l-3-3m0 0l-3 3m3-3v12"/>
+              </svg>
+              WhatsApp: 919825515757
+            </a>
+          </div>
+        </div>
+
+        <!-- Contact Cards -->
+        <div class="space-y-4">
+          <div class="flex items-start gap-3">
+            <div class="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center flex-shrink-0">
+              <svg class="h-5 w-5 text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                <path d="M22 7l-5 20a1.998 1.998 0 0 1-1.898 1.43h-9.91a2 2 0 0 1-1.898-1.43L2 7"/>
+              </svg>
+            </div>
+            <div>
+              <h3 class="font-medium text-primary">Address</h3>
+              <p class="text-slate-500 text-sm">Leela Circle, Shree alekh, complex, Bhavnagar - Sidsar Rd, Bhavnagar, Gujarat 364002</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-3">
+            <div class="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center flex-shrink-0">
+              <svg class="h-5 w-5 text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9L21 9l.91-.01zM4.11 2a2 2 0 0 0-2 2.08 19.79 19.79 0 0 0-8.63 3.07 19.5 19.5 0 0 0-6 6 19.79 19.79 0 0 0-3.07 8.67A2 2 0 0 0 2 22h3a2 2 0 0 1 2-1.72 12.84 12.84 0 0 0 .7-2.81 2 2 0 0 1-.45-2.11L21 15.91 9 9.01l-.91.01z"/>
+              </svg>
+            </div>
+            <div>
+              <h3 class="font-medium text-primary">Phone</h3>
+              <p class="text-slate-500 text-sm">098255 15757</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-3">
+            <div class="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center flex-shrink-0">
+              <svg class="h-5 w-5 text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10"/>
+                <polyline points="12 6 12 12 16 14"/>
+              </svg>
+            </div>
+            <div>
+              <h3 class="font-medium text-primary">Hours</h3>
+              <p class="text-slate-500 text-sm">Mon - Sat: By Appointment / Call for Hours</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= MAP SECTION ========================= -->
+  <section class="py-24 bg-surface">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="rounded-2xl overflow-hidden shadow-lg shadow-slate-900/5">
+        <!-- Google Maps Embed -->
+        <iframe
+          class="w-full h-[450]"
+          src="https://maps.google.com/maps?q=Sadvichar%20General%20Hospital%20and%20Nursing%20Home%20Leela%20Circle%2C%20Shree%20alekh%2C%20complex%2C%20Bhavnagar%20-%20Sidsar%20Rd%2C%20Bhavnagar%2C%20Gujarat%20364002&output=embed"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+        <!-- Direct link -->
+        <div class="p-4">
+          <a href="https://www.google.com/maps/place/Sadvichar+General+Hospital+and+Nursing+Home/data!3m6!1s0x395f5b76f641daf1:0xbb3f4940a488812e!2m2!1d72.1475165!3d21.7382647!4m6!1m2!1s0x395f5b76f641daf1:0xbb3f4940a488812e!2m1!1d72.1475165" class="text-accent text-sm font-medium hover:underline transition-colors" target="_blank" rel="noopener">
+            Open in Google Maps
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= BOOKING FORM SECTION ========================= -->
+  <section class="py-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-8">
+        <!-- Left: Summary Cards -->
+        <div>
+          <p class="text-sm uppercase tracking-widest text-accent mb-4">Quick Contact</p>
+          <div class="space-y-3">
+            <div class="p-4 rounded-lg bg-surface shadow-sm">
+              <p class="text-xs uppercase tracking-wider text-slate-400 mb-1">Call</p>
+              <p class="text-lg font-medium text-primary">098255 15757</p>
+            </div>
+            <div class="p-4 rounded-lg bg-surface shadow-sm">
+              <p class="text-xs uppercase tracking-wider text-slate-400 mb-1">WhatsApp</p>
+              <p class="text-lg font-medium text-accent">919825515757</p>
+            </div>
+            <div class="p-4 rounded-lg bg-surface shadow-sm">
+              <p class="text-xs uppercase tracking-wider text-slate-400 mb-1">Hours</p>
+              <p class="text-lg font-medium text-primary">Mon - Sat: By Appointment</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Booking Form -->
+        <div>
+          <p class="text-sm uppercase tracking-widest text-accent mb-4">Book an Appointment</p>
+          <form id="bookingForm" class="space-y-4">
+            <div>
+              <label for="fullName" class="block text-sm font-medium text-primary mb-2">Full Name</label>
+              <input type="text" id="fullName" name="fullName" required class="w-full px-4 py-3 border border-slate-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-primary transition-colors" placeholder="Enter your full name">
+            </div>
+            <div>
+              <label for="phone" class="block text-sm font-medium text-primary mb-2">Phone Number</label>
+              <input type="tel" id="phone" name="phone" required class="w-full px-4 py-3 border border-slate-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-primary transition-colors" placeholder="Enter phone number">
+            </div>
+            <div>
+              <label for="service" class="block text-sm font-medium text-primary mb-2">Service Required</label>
+              <select id="service" name="service" required class="w-full px-4 py-3 border border-slate-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-primary transition-colors">
+                <option value="" disabled>Select a service</option>
+                <option value="General Medicine">General Medicine</option>
+                <option value="Emergency Care">Emergency Care</option>
+                <option value="Maternity & Child Health">Maternity & Child Health</option>
+                <option value="Nursing Home Services">Nursing Home Services</option>
+                <option value="Diagnostics">Diagnostics</option>
+                <option value="Physiotherapy">Physiotherapy</option>
+              </select>
+            </div>
+            <div>
+              <label for="datetime" class="block text-sm font-medium text-primary mb-2">Preferred Date & Time</label>
+              <input type="datetime-local" id="datetime" name="datetime" required class="w-full px-4 py-3 border border-slate-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-primary transition-colors">
+            </div>
+            <div>
+              <label for="message" class="block text-sm font-medium text-primary mb-2">Message (Optional)</label>
+              <textarea id="message" name="message" rows="3" class="w-full px-4 py-3 border border-slate-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-primary transition-colors" placeholder="Any additional details..."></textarea>
+            </div>
+            <button type="submit" class="w-full px-6 py-4 bg-primary text-white text-base font-medium rounded-full hover:bg-primary/90 transition-all shadow-lg shadow-slate-900/5">
+              Submit Request
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= INLINE CONFIRMATION ========================= -->
+  <div id="confirmationBox" class="fixed inset-0 bg-black/48 backdrop-blur-sm z-50 hidden items-center justify-center">
+    <div class="bg-white rounded-2xl p-8 max-w-sm w-full shadow-lg shadow-slate-900/5 text-center transform scale-95 opacity-0 transition-all duration-300">
+      <svg class="h-12 w-12 mx-auto mb-4 text-green-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M20 6L9 17l-5-5"/>
+      </svg>
+      <h3 class="text-2xl font-bold text-primary mb-2">Request Submitted</h3>
+      <p class="text-slate-600 mb-6">Thank you for contacting Sadvichar General Hospital. We'll get back to you shortly.</p>
+      <button id="confirmCloseBtn" class="px-6 py-3 bg-primary text-white text-sm font-medium rounded-full hover:bg-primary/90 transition-all">
+        Close
+      </button>
+    </div>
+  </div>
+
+  <!-- ========================= FLOATING WHATSAPP BUTTON ========================= -->
+  <a href="https://wa.me/919825515757" class="fixed bottom-6 right-6 z-50 flex items-center gap-2 bg-accent text-white rounded-full p-3 hover:bg-accent/90 transition-all shadow-lg shadow-slate-900/5" aria-label="WhatsApp us">
+    <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke="currentColor">
+      <path d="M18.48 11.53a5.995 5.995 0 0 1-1.23-.57 5.989 5.989 0 0 1-.66-1.25c.03-.31.05-.62.05-.94 0-1.61-.83-2.96-2.03-3.63-.96-.56-1.29-.37-1.68.18-.35.52-.69 1.06-.89 1.81-.18 1.48-.87 3.67-2.04 4.48-.46.53-.92.87-1.42 1.05-.06.02-.12.03-.18.03-.35 0-.71-.03-1.02-.08a13.977 13.977 0 0 0 1.58 3.08 13.918 13.918 0 0 0 6.1 0 13.971 13.918 0 0 0 1.57-3.07 13.934 13.934 0 0 0-.17-1.02 13.968 13.968 0 0 0-.76-.78 13.956 13.956 0 0 0-1.06-.56c-.26-.17-.52-.25-.78-.25-.26 0-.52.08-.78.25a12.02 12.02 0 0 0-.76.77 12.049 12.049 0 0 0-.06 1.02 12.048 12.048 0 0 0 1.56 3.07z"/>
+      <path d="M15 13l-3-3m0 0l-3 3m3-3v12"/>
+    </svg>
+    Message
+  </a>
+
+  <!-- ========================= FOOTER ========================= -->
+  <footer class="bg-primary/5 border-t border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-8 mb-12">
+        <!-- Brand -->
+        <div class="sm:col-span-2">
+          <div class="flex items-center gap-2 mb-4">
+            <svg class="h-6 w-6 text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+            </svg>
+            <span class="text-xl font-bold font-heading text-primary">Sadvichar General Hospital and Nursing Home</span>
+          </div>
+          <p class="text-slate-400 text-sm">Compassionate care, closer to home. Providing comprehensive healthcare services since 2010.</p>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h4 class="font-medium text-primary mb-4">Quick Links</h4>
+          <nav class="space-y-2">
+            <a href="index.html" class="text-slate-400 hover:text-primary transition-colors text-sm">Home</a>
+            <a href="about.html" class="text-slate-400 hover:text-primary transition-colors text-sm">About</a>
+            <a href="services.html" class="text-slate-400 hover:text-primary transition-colors text-sm">Services</a>
+            <a href="reviews.html" class="text-slate-400 hover:text-primary transition-colors text-sm">Reviews</a>
+            <a href="contact.html" class="text-slate-400 hover:text-primary transition-colors text-sm">Contact</a>
+          </nav>
+        </div>
+
+        <!-- Address -->
+        <div>
+          <h4 class="font-medium text-primary mb-4">Address</h4>
+          <p class="text-slate-400 text-sm">Leela Circle, Shree alekh, complex, Bhavnagar - Sidsar Rd, Bhavnagar, Gujarat 364002</p>
+        </div>
+
+        <!-- Contact -->
+        <div>
+          <h4 class="font-medium text-primary mb-4">Contact</h4>
+          <p class="text-slate-400 text-sm">Phone: 098255 15757</p>
+          <p class="text-slate-400 text-sm">WhatsApp: 919825515757</p>
+          <p class="text-slate-400 text-sm">Mon - Sat: By Appointment</p>
+        </div>
+
+        <!-- Hours -->
+        <div>
+          <h4 class="font-medium text-primary mb-4">Hours</h4>
+          <p class="text-slate-400 text-sm">Mon - Sat: By Appointment / Call for Hours</p>
+        </div>
+      </div>
+
+      <div class="pt-8 border-t border-slate-200 flex flex-col sm:flex-row justify-between items-center gap-4">
+        <p class="text-slate-400 text-sm">2024 Sadvichar General Hospital and Nursing Home. All rights reserved.</p>
+        <nav class="flex gap-4">
+          <a href="index.html" class="text-slate-400 hover:text-primary transition-colors text-sm">Home</a>
+          <a href="about.html" class="text-slate-400 hover:text-primary transition-colors text-sm">About</a>
+          <a href="services.html" class="text-slate-400 hover:text-primary transition-colors text-sm">Services</a>
+          <a href="reviews.html" class="text-slate-400 hover:text-primary transition-colors text-sm">Reviews</a>
+          <a href="contact.html" class="text-slate-400 hover:text-primary transition-colors text-sm">Contact</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================= SCRIPTS ========================= -->
+  <script>
+    // Mobile menu toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const mobileMenuClose = mobileMenu.querySelector('button');
+
+    if (mobileMenuBtn && mobileMenu) {
+      mobileMenuBtn.addEventListener('click', () => {
+        mobileMenu.classList.remove('hidden');
+        mobileMenu.classList.add('translate-x-0');
+        mobileMenuBtn.setAttribute('aria-expanded', 'true');
+      });
+    }
+
+    if (mobileMenuClose) {
+      mobileMenuClose.addEventListener('click', () => {
+        mobileMenu.classList.add('translate-x-full');
+        mobileMenu.classList.add('hidden');
+        mobileMenuBtn.setAttribute('aria-expanded', 'false');
+      });
+    }
+
+    // Close mobile menu on link click
+    mobileMenu.addEventListener('click', (e) => {
+      if (e.target.tagName === 'A' || e.target.tagName === 'BUTTON') {
+        mobileMenu.classList.add('translate-x-full');
+        mobileMenu.classList.add('hidden');
+        mobileMenuBtn.setAttribute('aria-expanded', 'false');
+      }
+    });
+  </script>
+
+  <script>
+    // Form submission handling
+    const bookingForm = document.getElementById('bookingForm');
+    const confirmationBox = document.getElementById('confirmationBox');
+    const confirmCloseBtn = document.getElementById('confirmCloseBtn');
+
+    if (bookingForm) {
+      bookingForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+
+        const fullName = document.getElementById('fullName').value;
+        const phone = document.getElementById('phone').value;
+        const service = document.getElementById('service').value;
+        const datetime = document.getElementById('datetime').value;
+        const message = document.getElementById('message').value;
+
+        // Basic validation
+        if (!fullName || !phone || !service || !datetime) {
+          alert('Please fill in all required fields.');
+          return;
+        }
+
+        // Show confirmation box
+        confirmationBox.classList.remove('hidden');
+        setTimeout(() => {
+          confirmationBox.querySelector('div').classList.remove('scale-95', 'opacity-0');
+          confirmationBox.querySelector('div').classList.add('scale-100', 'opacity-100');
+        }, 10);
+
+        // Pre-filled WhatsApp link
+        const phoneNorm = phone.replace(/\s+/g, '');
+        const waUrl = `https://wa.me/${phoneNorm}?text=Hello%20Sadvichar%20General%20Hospital%2C%20I%20would%20like%20to%20book%20an%20appointment.%0A%0A%20-%20Name%3A%20${encodeURIComponent(fullName)}%0A%20-%20Service%3A%20${encodeURIComponent(service)}%0A%20-%20Preferred%20Date%20%26%20Time%3A%20${encodeURIComponent(datetime)}`;
+
+        // Open WhatsApp if phone exists
+        if (phoneNorm) {
+          window.open(waUrl, '_blank');
+        }
+
+        // Auto-close after 5 seconds
+        setTimeout(() => {
+          confirmationBox.classList.add('hidden');
+          confirmationBox.querySelector('div').classList.add('scale-95', 'opacity-0');
+          confirmationBox.querySelector('div').classList.remove('scale-100', 'opacity-100');
+        }, 5000);
+      });
+    }
+
+    // Close confirmation on button click
+    if (confirmCloseBtn) {
+      confirmCloseBtn.addEventListener('click', () => {
+        confirmationBox.classList.add('hidden');
+        confirmationBox.querySelector('div').classList.add('scale-95', 'opacity-0');
+        confirmationBox.querySelector('div').classList.remove('scale-100', 'opacity-100');
+      });
+    }
+  </script>
+
+  <script>
+    // IntersectionObserver for scroll reveal
+    document.addEventListener('DOMContentLoaded', () => {
+      const observerOptions = {
+        root: null,
+        rootMargin: '0px',
+        threshold: 0.1
+      };
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.style.opacity = '1';
+            entry.target.style.transform = 'translateY(0)';
+          }
+        });
+      }, observerOptions);
+
+      // Observe all sections and important elements
+      document.querySelectorAll('section').forEach(section => {
+        section.style.opacity = '1';
+        section.style.transform = 'translateY(0)';
+        section.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+        observer.observe(section);
+      });
+    });
+  </script>
+</body>
+</html>

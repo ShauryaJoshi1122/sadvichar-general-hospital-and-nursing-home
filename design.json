@@ -1,0 +1,48 @@
+{
+  "niche": "healthcare",
+  "tone": "empathetic, trustworthy, authoritative",
+  "tagline": "Compassionate care, closer to home",
+  "primary_hex": "#1e4d2b",
+  "secondary_hex": "#2d6a4f",
+  "accent_hex": "#ff6b35",
+  "surface_hex": "#f8fafc",
+  "ink_hex": "#0f172a",
+  "heading_font": "Fraunces",
+  "body_font": "Plus Jakarta Sans",
+  "border_radius": "rounded-2xl",
+  "shadow_style": "shadow-lg shadow-slate-900/5",
+  "brand_initial": "SG",
+  "services": [
+    {
+      "name": "General Medicine",
+      "short": "Comprehensive diagnosis and treatment for all age groups.",
+      "benefit": "Personalized health plans for long-term wellness."
+    },
+    {
+      "name": "Emergency Care",
+      "short": "24/7 critical care with advanced life support systems.",
+      "benefit": "Rapid response and stabilization during medical emergencies."
+    },
+    {
+      "name": "Maternity & Child Health",
+      "short": "Pre-natal checkups, delivery, and neonatal care.",
+      "benefit": "Safe motherhood and healthy beginnings for newborns."
+    },
+    {
+      "name": "Nursing Home Services",
+      "short": "Long-term and short-term residential care with nursing support.",
+      "benefit": "Comfortable recovery and daily living assistance for seniors."
+    },
+    {
+      "name": "Diagnostics",
+      "short": "In-house pathology and imaging services.",
+      "benefit": "Accurate reports with quick turnaround times."
+    },
+    {
+      "name": "Physiotherapy",
+      "short": "Rehabilitation and pain management through movement therapy.",
+      "benefit": "Restored mobility and improved quality of life."
+    }
+  ],
+  "business_hours": "Mon - Sat: By Appointment / Call for Hours"
+}
