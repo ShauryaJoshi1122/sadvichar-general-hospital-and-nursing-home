@@ -1,203 +1,513 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Services | Sadvichar General Hospital and Nursing Home</title>
-    <meta name="description" content="Explore our medical services at Sadvichar General Hospital in Bhavnagar. From General Medicine to Emergency Care and Maternity, we provide compassionate care.">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        primary: '#1e4d2b',
-                        secondary: '#2d6a4f',
-                        accent: '#ff6b35',
-                        surface: '#f8fafc',
-                        ink: '#0f172a'
-                    },
-                    fontFamily: {
-                        heading: ['Fraunces', 'serif'],
-                        sans: ['Plus Jakarta Sans', 'sans-serif']
-                    }
-                }
-            }
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services | Sadvichar General Hospital and Nursing Home</title>
+  <meta name="description" content="Sadvichar General Hospital and Nursing Home - Comprehensive medical services including General Medicine, Emergency Care, Maternity & Childcare, Diagnostics, and Nursing Home Services. Compassionate care closer to home.">
+  
+  <!-- Open Graph / Twitter -->
+  <meta property="og:title" content="Services | Sadvichar General Hospital and Nursing Home">
+  <meta property="og:description" content="Compassionate care closer to home. Comprehensive medical services for all ages.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://sadvicharhospital.com/services.html">
+  <meta property="og:image" content="https://example.com/hospital-hero.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Services | Sadvichar General Hospital and Nursing Home">
+  <meta name="twitter:description" content="Compassionate care closer to home.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            primary: '#1e3a5f',
+            secondary: '#2d6a4f',
+            accent: '#e87d2e',
+            surface: '#f8fafc',
+            ink: '#0f172a',
+          },
+          fontFamily: {
+            heading: ['Outfit', 'sans-serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+          },
         }
-    </script>
-    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "Sadvichar General Hospital and Nursing Home", "address": {"@type": "PostalAddress", "streetAddress": "Leela Circle, Shree alekh, complex, Bhavnagar - Sidsar Rd, Bhavnagar, Gujarat 364002"}, "telephone": "098255 15757", "aggregateRating": {"@type": "AggregateRating", "ratingValue": "4.7", "reviewCount": "674"}}</script>
+      }
+    }
+  </script>
 </head>
-<body class="bg-surface text-ink font-sans overflow-x-hidden">
+<body class="overflow-x-hidden">
 
-<nav class="sticky top-0 z-50 bg-white shadow-md">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="flex justify-between h-20 items-center">
-            <a href="index.html" class="flex items-center gap-2 font-bold text-primary text-xl">
-                <div class="w-8 h-8 bg-primary rounded-lg flex items-center justify-center text-white text-sm">SG</div>
-                <span>Sadvichar Hospital</span>
+  <!-- ========================= STICKY HEADER ========================= -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200/50">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <!-- Brand Mark + Title -->
+      <div class="flex items-center gap-3">
+        <!-- Inline SVG Brand Mark -->
+        <svg class="w-8 h-8 text-primary" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+        </svg>
+        <h1 class="text-2xl font-bold tracking-tight font-heading text-primary">Sadvichar General Hospital and Nursing Home</h1>
+      </div>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden md:flex items-center gap-8">
+        <a href="index.html" class="text-slate-600 hover:text-primary transition-colors font-medium">Home</a>
+        <a href="about.html" class="text-slate-600 hover:text-primary transition-colors font-medium">About</a>
+        <a href="services.html" class="text-primary border-b-2 border-primary/50" aria-current="page">Services</a>
+        <a href="reviews.html" class="text-slate-600 hover:text-primary transition-colors font-medium">Reviews</a>
+        <a href="contact.html" class="text-slate-600 hover:text-primary transition-colors font-medium">Contact</a>
+      </nav>
+
+      <!-- Right CTA Buttons -->
+      <div class="flex items-center gap-3">
+        <a href="tel:098255 15757" class="inline-flex items-center rounded-full border border-accent/30 bg-accent px-4 py-2 text-sm font-medium text-accent hover:bg-accent/90 transition-colors">
+          <svg class="w-4 h-4 mr-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 16.923a10 10 0 1 1-3.572-13.067L9.228 3.605a7 7 0 0 0 1.363 11.426L22 16.923z"/>
+          </svg>
+          Call Now
+        </a>
+        <a href="contact.html" class="inline-flex items-center rounded-full border border-slate-300 bg-slate-50 px-4 py-2 text-sm font-medium text-slate-600 hover:border-primary hover:text-primary transition-colors">
+          <svg class="w-4 h-4 mr-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 11.08V12a10 10 0 1 1-5.939-7.855"/>
+          </svg>
+          Book Visit
+        </a>
+      </div>
+    </div>
+
+    <!-- Mobile Hamburger -->
+    <button id="mobileMenuBtn" class="md:hidden w-10 h-10 p-2 flex flex-col items-center justify-center gap-1.5 text-slate-600 hover:text-primary transition-colors" aria-controls="mobileMenu" aria-expanded="false">
+      <span class="w-6 h-0.5 bg-slate-600 rounded-full transition-all duration-300" id="mobileMenuBar1"></span>
+      <span class="w-6 h-0.5 bg-slate-600 rounded-full transition-all duration-300" id="mobileMenuBar2"></span>
+      <span class="w-6 h-0.5 bg-slate-600 rounded-full transition-all duration-300" id="mobileMenuBar3"></span>
+    </button>
+  </header>
+
+  <!-- ========================= MOBILE DRAWER ========================= -->
+  <div id="mobileMenu" class="fixed inset-0 z-40 hidden bg-white/95 backdrop-blur-md transition-all duration-300 ease-out transform translate-x-full md:translate-x-0" aria-label="Main menu">
+    <ul class="flex flex-col items-center gap-6 py-16">
+      <li><a href="index.html" class="text-2xl font-bold font-heading text-primary">Home</a></li>
+      <li><a href="about.html" class="text-2xl font-bold font-heading text-slate-600">About</a></li>
+      <li><a href="services.html" class="text-2xl font-bold font-heading text-primary">Services</a></li>
+      <li><a href="reviews.html" class="text-2xl font-bold font-heading text-slate-600">Reviews</a></li>
+      <li><a href="contact.html" class="text-2xl font-bold font-heading text-primary">Contact</a></li>
+    </ul>
+    <div class="mt-8 w-full max-w-md">
+      <a href="tel:098255 15757" class="block rounded-full border border-accent bg-accent px-6 py-3 text-center text-sm font-medium text-accent hover:bg-accent/90 transition-colors">
+        Call Now
+      </a>
+      <a href="contact.html" class="mt-4 rounded-full border border-slate-300 bg-slate-50 px-6 py-3 text-center text-sm text-slate-600 hover:border-primary hover:text-primary transition-colors">
+        Book Visit
+      </a>
+    </div>
+  </div>
+
+  <!-- ========================= HERO SECTION ========================= -->
+  <section class="pt-32 pb-20 md:pt-48 md:pb-32 bg-surface relative">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center">
+        <p class="inline-flex items-center rounded-full border border-primary/20 bg-primary/5 px-4 py-2 text-xs font-medium text-primary mb-6">
+          <svg class="w-3.5 h-3.5 mr-2 text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+          </svg>
+          Comprehensive Medical Services
+        </p>
+        <h1 class="text-5xl md:text-6xl lg:text-7xl font-bold leading-tight tracking-tight font-heading text-primary mb-4">
+          Specialized Healthcare Services
+        </h1>
+        <p class="text-lg md:text-xl text-slate-600 max-w-2xl mx-auto mb-8 line-height-relaxed">
+          Compassionate care across specialized departments, designed with your wellbeing in mind.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-3 justify-center">
+          <a href="contact.html" class="inline-flex items-center rounded-full border border-accent bg-accent px-6 py-3 text-sm font-medium text-accent hover:bg-accent/90 transition-colors">
+            <svg class="w-4 h-4 mr-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 16.923a10 10 0 1 1-3.572-13.067L9.228 3.605a7 7 0 0 0 1.363 11.426L22 16.923z"/>
+            </svg>
+            Book a Visit
+          </a>
+          <a href="tel:098255 15757" class="inline-flex items-center rounded-full border border-slate-300 bg-slate-50 px-6 py-3 text-sm font-medium text-slate-600 hover:border-primary hover:text-primary transition-colors">
+            <svg class="w-4 h-4 mr-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 11.08V12a10 10 0 1 1-5.939-7.855"/>
+            </svg>
+            Call Now
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= SERVICES CARDS ========================= -->
+  <main class="max-w-7xl mx-auto px-6 py-24 md:py-32">
+    <div class="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+      <!-- Service Card Component -->
+      <template #card data="card">
+        <article class="group border rounded-2xl overflow-hidden shadow-slate-900/5 hover:shadow-xl transition-shadow">
+          <div class="p-6">
+            <h3 class="text-xl font-bold font-heading text-primary mb-2">{{ card.name }}</h3>
+            <p class="text-slate-500 text-sm leading-relaxed">{{ card.short }}</p>
+            <p class="mt-4 text-slate-600 text-sm leading-relaxed">{{ card.benefit }}</p>
+            <a href="contact.html#{{ card.name | slug }}" class="mt-4 inline-flex items-center rounded-full border border-accent bg-accent px-4 py-2 text-sm font-medium text-accent hover:bg-accent/90 transition-colors">
+              <svg class="w-4 h-4 mr-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 16.923a10 10 0 1 1-3.572-13.067L9.228 3.605a7 7 0 0 0 1.363 11.426L22 16.923z"/>
+              </svg>
+              Book This Service
             </a>
-            <div class="hidden md:flex gap-6 font-medium text-ink">
-                <a href="index.html" class="hover:text-primary">Home</a>
-                <a href="about.html" class="hover:text-primary">About</a>
-                <a href="services.html" class="text-primary border-b-2 border-primary">Services</a>
-                <a href="reviews.html" class="hover:text-primary">Reviews</a>
-                <a href="contact.html" class="hover:text-primary">Contact</a>
-            </div>
-            <div class="hidden md:flex gap-3">
-                <a href="tel:09825515757" class="px-4 py-2 text-primary font-semibold">Call Now</a>
-                <a href="contact.html" class="px-4 py-2 bg-accent text-white rounded-2xl hover:bg-opacity-90">Book Visit</a>
-            </div>
-            <button id="mobile-menu-btn" class="md:hidden p-2">Menu</button>
+          </div>
+        </article>
+      </template>
+
+      <!-- General Medicine -->
+      <article class="group border rounded-2xl overflow-hidden shadow-slate-900/5 hover:shadow-xl transition-shadow">
+        <div class="p-6">
+          <h3 class="text-xl font-bold font-heading text-primary mb-2">General Medicine</h3>
+          <p class="text-slate-500 text-sm leading-relaxed">Comprehensive diagnosis and treatment for all age groups</p>
+          <p class="mt-4 text-slate-600 text-sm leading-relaxed">Holistic health management under one roof</p>
+          <a href="contact.html#General-Medicine" class="mt-4 inline-flex items-center rounded-full border border-accent bg-accent px-4 py-2 text-sm font-medium text-accent hover:bg-accent/90 transition-colors">
+            <svg class="w-4 h-4 mr-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 16.923a10 10 0 1 1-3.572-13.067L9.228 3.605a7 7 0 0 0 1.363 11.426L22 16.923z"/>
+            </svg>
+            Book This Service
+          </a>
         </div>
+      </article>
+
+      <!-- Emergency Care -->
+      <article class="group border rounded-2xl overflow-hidden shadow-slate-900/5 hover:shadow-xl transition-shadow">
+        <div class="p-6">
+          <h3 class="text-xl font-bold font-heading text-primary mb-2">Emergency Care</h3>
+          <p class="text-slate-500 text-sm leading-relaxed">24/7 immediate medical attention for critical situations</p>
+          <p class="mt-4 text-slate-600 text-sm leading-relaxed">Rapid response and stabilization when every second counts</p>
+          <a href="contact.html#Emergency-Care" class="mt-4 inline-flex items-center rounded-full border border-accent bg-accent px-4 py-2 text-sm font-medium text-accent hover:bg-accent/90 transition-colors">
+            <svg class="w-4 h-4 mr-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 16.923a10 10 0 1 1-3.572-13.067L9.228 3.605a7 7 0 0 0 1.363 11.426L22 16.923z"/>
+            </svg>
+            Book This Service
+          </a>
+        </div>
+      </article>
+
+      <!-- Maternity & Childcare -->
+      <article class="group border rounded-2xl overflow-hidden shadow-slate-900/5 hover:shadow-xl transition-shadow">
+        <div class="p-6">
+          <h3 class="text-xl font-bold font-heading text-primary mb-2">Maternity &amp; Childcare</h3>
+          <p class="text-slate-500 text-sm leading-relaxed">Pre-natal checkups to pediatric wellness and vaccinations</p>
+          <p class="mt-4 text-slate-600 text-sm leading-relaxed">Safe journeys from pregnancy to childhood milestones</p>
+          <a href="contact.html#Maternity-&-Childcare" class="mt-4 inline-flex items-center rounded-full border border-accent bg-accent px-4 py-2 text-sm font-medium text-accent hover:bg-accent/90 transition-colors">
+            <svg class="w-4 h-4 mr-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 16.923a10 10 0 1 1-3.572-13.067L9.228 3.605a7 7 0 0 0 1.363 11.426L22 16.923z"/>
+            </svg>
+            Book This Service
+          </a>
+        </div>
+      </article>
+
+      <!-- Diagnostics -->
+      <article class="group border rounded-2xl overflow-hidden shadow-slate-900/5 hover:shadow-xl transition-shadow">
+        <div class="p-6">
+          <h3 class="text-xl font-bold font-heading text-primary mb-2">Diagnostics</h3>
+          <p class="text-slate-500 text-sm leading-relaxed">In-house pathology and imaging services with quick turnaround</p>
+          <p class="mt-4 text-slate-600 text-sm leading-relaxed">Accurate reports fast, reducing patient travel and wait times</p>
+          <a href="contact.html#Diagnostics" class="mt-4 inline-flex items-center rounded-full border border-accent bg-accent px-4 py-2 text-sm font-medium text-accent hover:bg-accent/90 transition-colors">
+            <svg class="w-4 h-4 mr-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 16.923a10 10 0 1 1-3.572-13.067L9.228 3.605a7 7 0 0 0 1.363 11.426L22 16.923z"/>
+            </svg>
+            Book This Service
+          </a>
+        </div>
+      </article>
+
+      <!-- Nursing Home Services -->
+      <article class="group border rounded-2xl overflow-hidden shadow-slate-900/5 hover:shadow-xl transition-shadow">
+        <div class="p-6">
+          <h3 class="text-xl font-bold font-heading text-primary mb-2">Nursing Home Services</h3>
+          <p class="text-slate-500 text-sm leading-relaxed">Long-term and short-term residential care with 24/7 nursing support</p>
+          <p class="mt-4 text-slate-600 text-sm leading-relaxed">Dignified comfort and medical supervision for recovery</p>
+          <a href="contact.html#Nursing-Home-Services" class="mt-4 inline-flex items-center rounded-full border border-accent bg-accent px-4 py-2 text-sm font-medium text-accent hover:bg-accent/90 transition-colors">
+            <svg class="w-4 h-4 mr-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 16.923a10 10 0 1 1-3.572-13.067L9.228 3.605a7 7 0 0 0 1.363 11.426L22 16.923z"/>
+            </svg>
+            Book This Service
+          </a>
+        </div>
+      </article>
     </div>
-</nav>
+  </main>
 
-<div id="mobile-menu" class="hidden md:hidden bg-white border-b p-4 space-y-4">
-    <a href="index.html" class="block">Home</a>
-    <a href="about.html" class="block">About</a>
-    <a href="services.html" class="block text-primary font-bold">Services</a>
-    <a href="reviews.html" class="block">Reviews</a>
-    <a href="contact.html" class="block">Contact</a>
-</div>
-
-<header class="py-16 bg-white">
-    <div class="max-w-4xl mx-auto px-4 text-center">
-        <h1 class="font-heading text-5xl text-primary mb-6">Our Specialized Services</h1>
-        <p class="text-xl text-slate-600">Compassionate care, closer to home. We provide a full spectrum of medical services designed for your health and well-being.</p>
+  <!-- ========================= HOW IT WORKS ========================= -->
+  <section class="bg-primary/5 pb-24 md:pb-32">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid max-w-2xl mx-auto grid-cols-1 gap-6 md:grid-cols-3 text-center">
+        <div class="group relative flex flex-col items-center rounded-2xl border border-primary/20 bg-white p-6 hover:border-primary transition-colors">
+          <div class="w-14 h-14 rounded-full bg-primary flex items-center justify-center mb-4">
+            <svg class="w-7 h-7 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+              <polyline points="9 22 9 12 15 12 15 22"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold font-heading text-primary mb-2">1. Reach Out / Book</h3>
+          <p class="text-slate-500 text-sm">Book a visit or call our team to schedule your consultation</p>
+        </div>
+        <div class="group relative flex flex-col items-center rounded-2xl border border-primary/20 bg-white p-6 hover:border-primary transition-colors">
+          <div class="w-14 h-14 rounded-full bg-primary flex items-center justify-center mb-4">
+            <svg class="w-7 h-7 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10"/>
+              <polyline points="12 6 12 12 16 14"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold font-heading text-primary mb-2">2. Consultation / Visit</h3>
+          <p class="text-slate-500 text-sm">Visit our facility for a comprehensive consultation with our specialists</p>
+        </div>
+        <div class="group relative flex flex-col items-center rounded-2xl border border-primary/20 bg-white p-6 hover:border-primary transition-colors">
+          <div class="w-14 h-14 rounded-full bg-primary flex items-center justify-center mb-4">
+            <svg class="w-7 h-7 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold font-heading text-primary mb-2">3. Quality Delivery &amp; Follow-up</h3>
+          <p class="text-slate-500 text-sm">Receive quality care with dedicated follow-up support</p>
+        </div>
+      </div>
     </div>
-</header>
+  </section>
 
-<section class="py-16 max-w-7xl mx-auto px-4">
-    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-        <!-- Service Cards -->
-        <div class="p-8 bg-white rounded-2xl shadow-lg shadow-slate-900/5 border border-slate-100">
-            <h3 class="font-heading text-2xl text-primary mb-3">General Medicine</h3>
-            <p class="text-slate-600 mb-4">Comprehensive diagnosis and treatment for all age groups.</p>
-            <p class="text-secondary font-medium mb-6 italic">Benefit: Personalized health plans for long-term wellness.</p>
-            <a href="contact.html" class="text-accent font-semibold">Book This Service &rarr;</a>
+  <!-- ========================= FAQ ACCORDION ========================= -->
+  <section class="py-24 md:py-32 bg-surface">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-12">
+        <h2 class="text-4xl md:text-5xl font-bold font-heading text-primary mb-4">Frequently Asked Questions</h2>
+        <p class="text-slate-500 text-lg max-w-2xl mx-auto line-height-relaxed">
+          Find answers to common questions about our services and facilities.
+        </p>
+      </div>
+
+      <div class="space-y-2">
+        <!-- FAQ Item 1 -->
+        <div class="accordion-item border rounded-2xl shadow-slate-900/5">
+          <button class="accordion-button w-full flex items-center justify-between py-4 px-6 text-left font-medium text-slate-600 hover:text-primary transition-colors" aria-expanded="true" aria-controls="faq-1">
+            <span>What are your visiting hours?</span>
+            <svg class="w-5 h-5 transition-transform duration-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" id="icon-1">
+              <path d="M9 5l7 7-7 7"/>
+            </svg>
+          </button>
+          <div id="faq-1" class="accordion-content py-4 px-6 text-slate-500 text-sm leading-relaxed">Visiting hours are by appointment only. Please contact us to schedule a visit with your loved one.</div>
         </div>
-        <div class="p-8 bg-white rounded-2xl shadow-lg shadow-slate-900/5 border border-slate-100">
-            <h3 class="font-heading text-2xl text-primary mb-3">Emergency Care</h3>
-            <p class="text-slate-600 mb-4">24/7 critical care with advanced life support systems.</p>
-            <p class="text-secondary font-medium mb-6 italic">Benefit: Rapid response and stabilization during medical emergencies.</p>
-            <a href="contact.html" class="text-accent font-semibold">Book This Service &rarr;</a>
+
+        <!-- FAQ Item 2 -->
+        <div class="accordion-item border rounded-2xl shadow-slate-900/5">
+          <button class="accordion-button w-full flex items-center justify-between py-4 px-6 text-left font-medium text-slate-600 hover:text-primary transition-colors" aria-expanded="false" aria-controls="faq-2">
+            <span>Do you accept insurance?</span>
+            <svg class="w-5 h-5 transition-transform duration-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" id="icon-2">
+              <path d="M9 5l7 7-7 7"/>
+            </svg>
+          </button>
+          <div id="faq-2" class="accordion-content py-4 px-6 text-slate-500 text-sm leading-relaxed">We accept most major insurance plans. Please contact our billing department to verify your coverage.</div>
         </div>
-        <div class="p-8 bg-white rounded-2xl shadow-lg shadow-slate-900/5 border border-slate-100">
-            <h3 class="font-heading text-2xl text-primary mb-3">Maternity & Child Health</h3>
-            <p class="text-slate-600 mb-4">Pre-natal checkups, delivery, and neonatal care.</p>
-            <p class="text-secondary font-medium mb-6 italic">Benefit: Safe motherhood and healthy beginnings for newborns.</p>
-            <a href="contact.html" class="text-accent font-semibold">Book This Service &rarr;</a>
+
+        <!-- FAQ Item 3 -->
+        <div class="accordion-item border rounded-2xl shadow-slate-900/5">
+          <button class="accordion-button w-full flex items-center justify-between py-4 px-6 text-left font-medium text-slate-600 hover:text-primary transition-colors" aria-expanded="false" aria-controls="faq-3">
+            <span>How do I book an appointment?</span>
+            <svg class="w-5 h-5 transition-transform duration-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" id="icon-3">
+              <path d="M9 5l7 7-7 7"/>
+            </svg>
+          </button>
+          <div id="faq-3" class="accordion-content py-4 px-6 text-slate-500 text-sm leading-relaxed">You can book an appointment by calling us at 098255 15757 or visiting our contact page to schedule online.</div>
         </div>
-        <div class="p-8 bg-white rounded-2xl shadow-lg shadow-slate-900/5 border border-slate-100">
-            <h3 class="font-heading text-2xl text-primary mb-3">Nursing Home Services</h3>
-            <p class="text-slate-600 mb-4">Long-term and short-term residential care with nursing support.</p>
-            <p class="text-secondary font-medium mb-6 italic">Benefit: Comfortable recovery and daily living assistance for seniors.</p>
-            <a href="contact.html" class="text-accent font-semibold">Book This Service &rarr;</a>
+
+        <!-- FAQ Item 4 -->
+        <div class="accordion-item border rounded-2xl shadow-slate-900/5">
+          <button class="accordion-button w-full flex items-center justify-between py-4 px-6 text-left font-medium text-slate-600 hover:text-primary transition-colors" aria-expanded="false" aria-controls="faq-4">
+            <span>What should I bring for my first visit?</span>
+            <svg class="w-5 h-5 transition-transform duration-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" id="icon-4">
+              <path d="M9 5l7 7-7 7"/>
+            </svg>
+          </button>
+          <div id="faq-4" class="accordion-content py-4 px-6 text-slate-500 text-sm leading-relaxed">Please bring a valid ID, your insurance card (if applicable), a list of current medications, and any relevant medical records.</div>
         </div>
-        <div class="p-8 bg-white rounded-2xl shadow-lg shadow-slate-900/5 border border-slate-100">
-            <h3 class="font-heading text-2xl text-primary mb-3">Diagnostics</h3>
-            <p class="text-slate-600 mb-4">In-house pathology and imaging services.</p>
-            <p class="text-secondary font-medium mb-6 italic">Benefit: Accurate reports with quick turnaround times.</p>
-            <a href="contact.html" class="text-accent font-semibold">Book This Service &rarr;</a>
+
+        <!-- FAQ Item 5 -->
+        <div class="accordion-item border rounded-2xl shadow-slate-900/5">
+          <button class="accordion-button w-full flex items-center justify-between py-4 px-6 text-left font-medium text-slate-600 hover:text-primary transition-colors" aria-expanded="false" aria-controls="faq-5">
+            <span>Do you offer teleconsultations?</span>
+            <svg class="w-5 h-5 transition-transform duration-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" id="icon-5">
+              <path d="M9 5l7 7-7 7"/>
+            </svg>
+          </button>
+          <div id="faq-5" class="accordion-content py-4 px-6 text-slate-500 text-sm leading-relaxed">Yes, we offer teleconsultations for certain specialties. Please call to check availability and schedule a virtual appointment.</div>
         </div>
-        <div class="p-8 bg-white rounded-2xl shadow-lg shadow-slate-900/5 border border-slate-100">
-            <h3 class="font-heading text-2xl text-primary mb-3">Physiotherapy</h3>
-            <p class="text-slate-600 mb-4">Rehabilitation and pain management through movement therapy.</p>
-            <p class="text-secondary font-medium mb-6 italic">Benefit: Restored mobility and improved quality of life.</p>
-            <a href="contact.html" class="text-accent font-semibold">Book This Service &rarr;</a>
-        </div>
+      </div>
     </div>
-</section>
+  </section>
 
-<section class="py-16 bg-white">
-    <div class="max-w-4xl mx-auto px-4">
-        <h2 class="font-heading text-4xl text-primary text-center mb-12">How It Works</h2>
-        <div class="grid md:grid-cols-3 gap-8">
-            <div class="text-center">
-                <div class="w-12 h-12 bg-accent text-white rounded-full flex items-center justify-center mx-auto mb-4 font-bold">1</div>
-                <h4 class="font-bold mb-2">Reach Out / Book</h4>
-                <p class="text-sm text-slate-600">Contact us via phone or our booking form to schedule your visit.</p>
-            </div>
-            <div class="text-center">
-                <div class="w-12 h-12 bg-accent text-white rounded-full flex items-center justify-center mx-auto mb-4 font-bold">2</div>
-                <h4 class="font-bold mb-2">Consultation / Visit</h4>
-                <p class="text-sm text-slate-600">Meet with our medical experts for a thorough assessment.</p>
-            </div>
-            <div class="text-center">
-                <div class="w-12 h-12 bg-accent text-white rounded-full flex items-center justify-center mx-auto mb-4 font-bold">3</div>
-                <h4 class="font-bold mb-2">Quality Care</h4>
-                <p class="text-sm text-slate-600">Receive treatment plans and follow-up support for recovery.</p>
-            </div>
-        </div>
-    </div>
-</section>
+  <!-- ========================= FLOATING WHATSAPP ========================= -->
+  <a href="https://wa.me/919825515757" class="fixed bottom-6 right-6 z-50 rounded-full bg-green-500 p-3 shadow-lg shadow-slate-900/5 hover:bg-green-600 transition-colors" target="_blank" rel="noopener">
+    <svg class="w-6 h-6 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <path d="M22 16.923a10 10 0 1 1-3.572-13.067L9.228 3.605a7 7 0 0 0 1.363 11.426L22 16.923z"/>
+      <line x1="12" y1="13" x2="12" y2="3"/>
+      <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+      <circle cx="12" cy="10" r="3"/>
+    </svg>
+  </a>
 
-<section class="py-16 max-w-3xl mx-auto px-4">
-    <h2 class="font-heading text-4xl text-primary text-center mb-12">Frequently Asked Questions</h2>
-    <div class="space-y-4">
-        <div class="faq-item border-b pb-4">
-            <button class="w-full flex justify-between items-center text-left font-bold text-lg p-2 faq-toggle">Are you open 24/7? <span>+</span></button>
-            <div class="hidden p-2 text-slate-600">Yes, we provide 24/7 emergency care services for critical medical needs.</div>
+  <!-- ========================= FOOTER ========================= -->
+  <footer class="bg-primary/5 border-t border-slate-200/50 py-20 md:py-24">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid grid-cols-1 gap-12 md:grid-cols-2 lg:grid-cols-4">
+        <!-- Brand -->
+        <div class="col-span-1 md:col-span-2">
+          <div class="flex items-center gap-3 mb-4">
+            <svg class="w-8 h-8 text-primary" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+            </svg>
+            <h3 class="text-xl font-bold font-heading text-primary">Sadvichar General Hospital</h3>
+          </div>
+          <p class="text-slate-500 text-sm">Compassionate care closer to home, providing comprehensive medical services for families across the community.</p>
         </div>
-        <div class="faq-item border-b pb-4">
-            <button class="w-full flex justify-between items-center text-left font-bold text-lg p-2 faq-toggle">Do you accept insurance? <span>+</span></button>
-            <div class="hidden p-2 text-slate-600">Please contact our front desk at 098255 15757 to verify current insurance and payment options.</div>
-        </div>
-        <div class="faq-item border-b pb-4">
-            <button class="w-full flex justify-between items-center text-left font-bold text-lg p-2 faq-toggle">How do I book an appointment? <span>+</span></button>
-            <div class="hidden p-2 text-slate-600">You can call us directly or use the booking link on our contact page.</div>
-        </div>
-        <div class="faq-item border-b pb-4">
-            <button class="w-full flex justify-between items-center text-left font-bold text-lg p-2 faq-toggle">Is there in-house diagnostics? <span>+</span></button>
-            <div class="hidden p-2 text-slate-600">Yes, we offer comprehensive in-house pathology and imaging services.</div>
-        </div>
-        <div class="faq-item border-b pb-4">
-            <button class="w-full flex justify-between items-center text-left font-bold text-lg p-2 faq-toggle">Can I visit the nursing home? <span>+</span></button>
-            <div class="hidden p-2 text-slate-600">Yes, we welcome inquiries regarding our long-term care and nursing home facilities.</div>
-        </div>
-    </div>
-</section>
 
-<footer class="bg-primary text-white py-12">
-    <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-3 gap-8">
+        <!-- Quick Links -->
         <div>
-            <h4 class="font-bold text-xl mb-4">Sadvichar General Hospital</h4>
-            <p class="text-sm opacity-80">Compassionate care, closer to home. Serving the Bhavnagar community with dedication.</p>
+          <h4 class="font-bold font-heading text-primary mb-4">Quick Links</h4>
+          <ul class="space-y-3 text-slate-500 text-sm">
+            <li><a href="index.html" class="hover:text-primary transition-colors">Home</a></li>
+            <li><a href="about.html" class="hover:text-primary transition-colors">About</a></li>
+            <li><a href="services.html" class="hover:text-primary transition-colors">Services</a></li>
+            <li><a href="reviews.html" class="hover:text-primary transition-colors">Reviews</a></li>
+            <li><a href="contact.html" class="hover:text-primary transition-colors">Contact</a></li>
+          </ul>
         </div>
+
+        <!-- Address -->
         <div>
-            <h4 class="font-bold text-lg mb-4">Quick Links</h4>
-            <div class="space-y-2 text-sm">
-                <a href="index.html" class="block">Home</a>
-                <a href="about.html" class="block">About</a>
-                <a href="services.html" class="block">Services</a>
-                <a href="reviews.html" class="block">Reviews</a>
-                <a href="contact.html" class="block">Contact</a>
-            </div>
+          <h4 class="font-bold font-heading text-primary mb-4">Location</h4>
+          <address class="text-slate-500 text-sm space-y-2">
+            <p>Leela Circle, Shree alekh, complex,</p>
+            <p>Bhavnagar - Sidsar Rd,</p>
+            <p>Bhavnagar, Gujarat 364002</p>
+          </address>
         </div>
+
+        <!-- Contact -->
         <div>
-            <h4 class="font-bold text-lg mb-4">Contact</h4>
-            <p class="text-sm opacity-80">Leela Circle, Bhavnagar - Sidsar Rd, Gujarat</p>
-            <p class="text-sm opacity-80">Phone: 098255 15757</p>
-            <p class="text-sm opacity-80">Mon - Sat: By Appointment</p>
+          <h4 class="font-bold font-heading text-primary mb-4">Contact</h4>
+          <ul class="text-slate-500 text-sm space-y-3">
+            <li><a href="tel:098255 15757" class="hover:text-primary transition-colors">098255 15757</a></li>
+            <li><a href="https://wa.me/919825515757" class="hover:text-primary transition-colors" target="_blank" rel="noopener">WhatsApp</a></li>
+          </ul>
         </div>
+      </div>
+
+      <div class="mt-12 pt-8 border-t border-slate-200/10 text-center text-slate-400 text-sm">
+        <p>&copy; 2024 Sadvichar General Hospital and Nursing Home. All rights reserved.</p>
+      </div>
     </div>
-</footer>
+  </footer>
 
-<a href="https://wa.me/919825515757" class="fixed bottom-6 right-6 bg-green-500 text-white p-4 rounded-full shadow-lg z-50">WhatsApp</a>
+  <!-- ========================= VANILLA JS ========================= -->
+  <script>
+    // Mobile menu toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const mobileMenuBar1 = document.getElementById('mobileMenuBar1');
+    const mobileMenuBar2 = document.getElementById('mobileMenuBar2');
+    const mobileMenuBar3 = document.getElementById('mobileMenuBar3');
 
-<script>
-    document.getElementById('mobile-menu-btn').addEventListener('click', () => {
-        document.getElementById('mobile-menu').classList.toggle('hidden');
+    mobileMenuBtn.addEventListener('click', function() {
+      mobileMenu.classList.toggle('hidden');
+      mobileMenu.classList.toggle('translate-x-0');
+      mobileMenu.classList.toggle('translate-x-full');
+
+      // Hamburger animation
+      if (mobileMenu.classList.contains('translate-x-0')) {
+        mobileMenuBar1.style.transform = 'rotate(45deg) translate(5px, 5px)';
+        mobileMenuBar2.style.opacity = '0';
+        mobileMenuBar3.style.transform = 'rotate(-45deg) translate(7px, -6px)';
+      } else {
+        mobileMenuBar1.style.transform = 'none';
+        mobileMenuBar2.style.opacity = '1';
+        mobileMenuBar3.style.transform = 'none';
+      }
     });
 
-    document.querySelectorAll('.faq-toggle').forEach(btn => {
-        btn.addEventListener('click', () => {
-            const content = btn.nextElementSibling;
-            content.classList.toggle('hidden');
-            btn.querySelector('span').textContent = content.classList.contains('hidden') ? '+' : '-';
+    // Close mobile menu on link click
+    mobileMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        mobileMenu.classList.add('translate-x-full');
+        mobileMenuBar1.style.transform = 'none';
+        mobileMenuBar2.style.opacity = '1';
+        mobileMenuBar3.style.transform = 'none';
+      });
+    });
+
+    // FAQ Accordion
+    document.querySelectorAll('.accordion-button').forEach(button => {
+      button.addEventListener('click', function() {
+        const item = this.parentElement;
+        const isActive = item.classList.contains('active');
+
+        // Close all items
+        document.querySelectorAll('.accordion-item').forEach(i => {
+          i.classList.remove('active');
+          const content = i.querySelector('.accordion-content');
+          const icon = i.querySelector('svg');
+          if (content) content.style.maxHeight = null;
+          if (icon) icon.style.transform = 'rotate(0deg)';
         });
+
+        // Toggle current
+        if (!isActive) {
+          item.classList.add('active');
+          const content = item.querySelector('.accordion-content');
+          const icon = item.querySelector('svg');
+          if (content) content.style.maxHeight = content.scrollHeight + 'px';
+          if (icon) icon.style.transform = 'rotate(90deg)';
+        }
+      });
     });
-</script>
+
+    // Ensure initial open item stays open
+    document.addEventListener('DOMContentLoaded', function() {
+      const firstItem = document.querySelector('.accordion-item');
+      if (firstItem) {
+        firstItem.classList.add('active');
+        const content = firstItem.querySelector('.accordion-content');
+        const icon = firstItem.querySelector('svg');
+        if (content) content.style.maxHeight = content.scrollHeight + 'px';
+        if (icon) icon.style.transform = 'rotate(90deg)';
+      }
+    });
+
+    // Intersection Observer for scroll reveal
+    document.addEventListener('DOMContentLoaded', function() {
+      const observerOptions = {
+        root: null,
+        rootMargin: '0px',
+        threshold: 0.1
+      };
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.style.opacity = '1';
+            entry.target.style.transform = 'translateY(0)';
+          }
+        });
+      }, observerOptions);
+
+      document.querySelectorAll('.scroll-reveal').forEach(el => {
+        el.style.opacity = '0';
+        el.style.transform = 'translateY(20px)';
+        el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+        observer.observe(el);
+      });
+    });
+  </script>
 </body>
 </html>

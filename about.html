@@ -1,470 +1,1233 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>About Us | Sadvichar General Hospital and Nursing Home</title>
-  <meta name="description" content="About Sadvichar General Hospital and Nursing Home: Compassionate care closer to home. Learn our story, mission, standards, and team.">
-  <!-- Open Graph -->
-  <meta property="og:title" content="About Us | Sadvichar General Hospital and Nursing Home">
-  <meta property="og:description" content="Compassionate care closer to home. Learn our story, mission, standards, and team.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://sadvichar.com/about.html">
-  <meta property="og:image" content="https://images.unsplash.com/photo-1581091011105-118000056013?w=1200&h=630&fit=crop">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Us | Sadvichar General Hospital and Nursing Home</title>
+    <meta
+      name="description"
+      content="Sadvichar General Hospital and Nursing Home - Compassionate care closer to home. Learn about our mission, values, hygiene standards, and team facilities."
+    />
 
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      darkMode: 'class',
-      theme: {
-        extend: {
-          colors: {
-            primary: '#1e4d2b',
-            secondary: '#2d6a4f',
-            accent: '#ff6b35',
-            surface: '#f8fafc',
-            ink: '#0f172a',
-          },
-          fontFamily: {
-            heading: ['Fraunces', 'serif'],
-            sans: ['Plus Jakarta Sans', 'sans-serif'],
+    <!-- Open Graph / Social -->
+    <meta property="og:title" content="About Us | Sadvichar General Hospital and Nursing Home" />
+    <meta property="og:description" content="Compassionate care closer to home" />
+    <meta property="og:type" content="website" />
+
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Tailwind CDN with design tokens -->
+    <script
+      src="https://cdn.tailwindcss.com"
+      defer
+    ></script>
+    <script>
+      // Tailwind config with design tokens
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: "#1e3a5f",
+              secondary: "#2d6a4f",
+              accent: "#e87d2e",
+              surface: "#f8fafc",
+              ink: "#0f172a",
+            },
+            fontFamily: {
+              heading: ["Outfit", "sans-serif"],
+              sans: ["Plus Jakarta Sans", "sans-serif"],
+            },
           },
         },
-      },
-    };
-  </script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-</head>
-<body class="overflow-x-hidden">
+      };
+    </script>
 
-  <!-- ========================= STICKY HEADER ========================= -->
-  <header class="bg-white/90 backdrop-blur-xl border-b border-slate-200 fixed top-0 left-0 right-0 z-50">
-    <div class="max-w-7xl mx-auto px-6 py-3 flex items-center justify-between">
-      <!-- Brand Mark + Title -->
-      <div class="flex items-center gap-3">
-        <!-- Inline SVG Brand Mark -->
-        <button aria-label="Open menu" id="mobileMenuBtn" class="md:hidden p-2" style="width: 44px; height: 44px;">
-          <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <path d="M3 12l2-2m6 6l2-2m-6-6l2-2"/>
+    <style>
+      /* Focus visible for accessibility */
+      *:focus-visible {
+        outline: 2px solid var(--secondary, #2d6a4f);
+        outline-offset: 2px;
+      }
+
+      /* Reduced motion */
+      @media (prefers-reduced-motion: reduce) {
+        * {
+          animation-duration: 0.01ms !important;
+          transition-duration: 0.01ms !important;
+        }
+      }
+    </style>
+  </head>
+
+  <body class="overflow-x-hidden bg-slate-50 text-slate-900 antialiased">
+
+    <!-- ========================== STICKY HEADER ========================== -->
+    <header
+      class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-100"
+    >
+      <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+        <!-- Brand Mark + Title -->
+        <div class="flex items-center gap-3">
+          <!-- Inline SVG Brand Mark -->
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="32"
+            height="32"
+            viewBox="0 0 32 32"
+            fill="none"
+            class="text-primary"
+          >
+            <rect width="32" height="32" rx="8" fill="#1e3a5f" />
+            <path
+              d="M6 10h20v4H6zM6 18h20v4H6zM6 26h20v4H6z"
+              fill="#e87d2e"
+            />
           </svg>
-        </button>
-        <h1 class="text-xl font-bold tracking-tight" style="font-family: 'Fraunces', serif;">Sadvichar General Hospital and Nursing Home</h1>
+          <h1
+            class="text-2xl font-bold tracking-tight"
+            style="font-family: 'Outfit', sans-serif;"
+          >
+            Sadvichar General Hospital and Nursing Home
+          </h1>
+        </div>
+
+        <!-- Desktop Nav -->
+        <nav class="hidden md:flex items-center gap-8">
+          <a
+            href="index.html"
+            class="text-slate-600 hover:text-primary transition-colors"
+            data-page="home"
+          >Home</a>
+          <a
+            href="about.html"
+            class="text-primary border-b-2 border-primary/40"
+            data-page="about"
+            aria-current="page"
+          >About</a>
+          <a
+            href="services.html"
+            class="text-slate-600 hover:text-primary transition-colors"
+            data-page="services"
+          >Services</a>
+          <a
+            href="reviews.html"
+            class="text-slate-600 hover:text-primary transition-colors"
+            data-page="reviews"
+          >Reviews</a>
+          <a
+            href="contact.html"
+            class="text-slate-600 hover:text-primary transition-colors"
+            data-page="contact"
+          >Contact</a>
+        </nav>
+
+        <!-- CTA Buttons -->
+        <div class="flex items-center gap-3">
+          <a
+            href="tel:098255 15757"
+            class="inline-flex items-center rounded-md bg-primary px-4 py-2 text-sm font-medium text-white hover:opacity-90 transition-opacity"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              class="mr-1"
+            >
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.32 8.08 8.08 0 0 0 1.16 4.89 2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63 3.07A19.5 19.5 0 0 1 2 8v-3m9.91-.02a7 7 0 0 0-1.4-8.94L2 5M2 10l7 6 7-6M2 15l7 6 7-6" />
+            </svg>
+            Call Now
+          </a>
+          <a
+            href="contact.html"
+            class="inline-flex rounded-md bg-secondary px-4 py-2 text-sm font-medium text-white hover:opacity-90 transition-opacity"
+          >
+            Book Visit
+          </a>
+        </div>
       </div>
 
-      <!-- Desktop Nav -->
-      <nav class="hidden md:flex items-center gap-8">
-        <a href="index.html" class="text-slate-600 hover:text-primary transition-colors font-medium">Home</a>
-        <a href="about.html" class="text-primary border-b-2 border-primary/40" aria-current="page">About</a>
-        <a href="services.html" class="text-slate-600 hover:text-primary transition-colors font-medium">Services</a>
-        <a href="reviews.html" class="text-slate-600 hover:text-primary transition-colors font-medium">Reviews</a>
-        <a href="contact.html" class="text-slate-600 hover:text-primary transition-colors font-medium">Contact</a>
-      </nav>
-
-      <!-- CTA Buttons -->
-      <div class="flex items-center gap-3">
-        <a href="tel:098255 15757" class="inline-flex items-center gap-2 px-4 py-2 border border-accent/30 rounded-full text-accent text-sm font-medium hover:bg-accent/5 transition">
-          <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16.53 16.53 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
-          </svg>
-          Call Now
-        </a>
-        <a href="contact.html" class="inline-flex items-center gap-2 px-4 py-2 border border-primary rounded-full bg-primary text-white text-sm font-medium hover opacity-90 transition">
-          Book Visit
-        </a>
-      </div>
-    </div>
-  </header>
-
-  <!-- ========================= MOBILE DRAWER ========================= -->
-  <div id="mobileDrawer" class="fixed inset-0 top-0 right-0 left-0 bg-slate-900/95 backdrop-blur-xl transform translate-x-full transition-transform duration-300 z-40">
-    <div class="h-full w-full border-r border-slate-700 p-6 flex flex-col gap-5">
-      <button aria-label="Close menu" id="mobileCloseBtn" class="absolute top-4 right-4 text-slate-400 hover:text-white transition" style="width: 32px; height: 32px;">
-        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-          <path d="M18 6L6 18M6 6l12 12"/>
+      <!-- Mobile Hamburger -->
+      <button
+        id="mobileMenuBtn"
+        class="md:hidden p-2"
+        aria-controls="mobileMenu"
+        aria-expanded="false"
+      >
+        <svg
+          width="30"
+          height="30"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+        >
+          <line x1="3" y1="6" x2="21" y2="6" />
+          <line x1="3" y1="12" x2="21" y2="12" />
+          <line x1="3" y1="18" x2="21" y2="18" />
         </svg>
       </button>
-      <a href="index.html" class="text-xl font-semibold text-white hover:text-accent transition">Home</a>
-      <a href="about.html" class="text-xl font-semibold text-white hover:text-accent transition">About</a>
-      <a href="services.html" class="text-xl font-semibold text-white hover:text-accent transition">Services</a>
-      <a href="reviews.html" class="text-xl font-semibold text-white hover:text-accent transition">Reviews</a>
-      <a href="contact.html" class="text-xl font-semibold text-white hover:text-accent transition">Contact</a>
-      <div class="pt-4 border-t border-slate-700">
-        <a href="tel:098255 15757" class="text-accent text-sm font-medium hover:underline">Call: 098255 15757</a>
+    </header>
+
+    <!-- ========================== MOBILE DRAWER ========================== -->
+    <div
+      id="mobileMenu"
+      class="fixed inset-0 z-40 bg-slate-900/95 hidden top-20 left-0 w-full md:hidden transform translate-x-full transition-transform duration-300"
+      aria-label="Main menu"
+    >
+      <div class="flex flex-col h-full p-6 pt-8">
+        <button
+          id="mobileCloseBtn"
+          class="absolute top-4 right-4 text-white hover:text-primary transition-colors"
+          aria-label="Close menu"
+        >
+          <svg
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          >
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+
+        <nav class="flex flex-col gap-4">
+          <a
+            href="index.html"
+            class="block text-lg font-medium text-white hover:text-primary transition-colors"
+          >Home</a>
+          <a
+            href="about.html"
+            class="block text-lg font-medium text-primary"
+          >About</a>
+          <a
+            href="services.html"
+            class="block text-lg font-medium text-white hover:text-primary transition-colors"
+          >Services</a>
+          <a
+            href="reviews.html"
+            class="block text-lg font-medium text-white hover:text-primary transition-colors"
+          >Reviews</a>
+          <a
+            href="contact.html"
+            class="block text-lg font-medium text-white hover:text-primary transition-colors"
+          >Contact</a>
+        </nav>
+
+        <div class="mt-auto flex flex-col items-center gap-3">
+          <a
+            href="tel:098255 15757"
+            class="inline-flex items-center rounded-md bg-primary px-4 py-2 text-sm font-medium text-white"
+          >
+            Call Now
+          </a>
+          <a
+            href="contact.html"
+            class="inline-flex rounded-md bg-secondary px-4 py-2 text-sm font-medium text-white"
+          >
+            Book Visit
+          </a>
+        </div>
       </div>
     </div>
-  </div>
 
-  <!-- ========================= HERO SECTION ========================= -->
-  <section class="pt-20 pb-12 md:pt-32 md:pb-20 relative">
-    <div class="max-w-7xl mx-auto px-6">
-      <div class="grid lg:grid-cols-2 gap-8 items-center">
-        <div>
-          <p class="text-accent text-sm font-medium uppercase tracking-wider mb-4">About Us</p>
-          <h1 class="text-5xl md:text-6xl lg:text-7xl font-bold leading-tight tracking-tight" style="font-family: 'Fraunces', serif;">
-            Compassionate Care<br>
-            Closer to Home
-          </h1>
-          <p class="mt-4 text-lg text-slate-600 leading-relaxed">
-            Sadvichar General Hospital and Nursing Home has been serving the Bhavnagar community with dedication and empathy since our establishment. We are committed to providing comprehensive healthcare services with a personal touch, ensuring every patient feels heard, respected, and cared for.
-          </p>
-          <div class="mt-6 flex flex-wrap gap-3">
-            <a href="services.html" class="inline-flex items-center gap-2 px-5 py-3 border border-primary rounded-full bg-primary text-white text-sm font-medium hover:bg-opacity-90 transition">
-              Our Services
-              <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <path d="M5 12h14M12 5l7 7-7 7"/>
-              </svg>
-            </a>
-            <a href="contact.html" class="inline-flex items-center gap-2 px-5 py-3 border border-slate-300 rounded-full text-slate-600 text-sm font-medium hover:text-primary transition">
-              Visit Us
-              <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16.53 16.53 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
-              </svg>
-            </a>
-          </div>
-        </div>
+    <!-- ========================== HERO SECTION ========================== -->
+    <section
+      class="relative min-h-screen bg-gradient-to-b from-primary via-secondary to-surface px-6 py-24 md:py-32 overflow-hidden"
+    >
+      <div class="max-w-7xl mx-auto">
+        <!-- Shape accent -->
+        <div
+          class="absolute -top-4 -right-4 w-64 h-64 bg-accent/10 rounded-full blur-3xl md:-top-20 md:right-0"
+        ></div>
 
-        <!-- Hero Illustration -->
-        <div class="relative">
-          <div class="aspect-square rounded-3xl overflow-hidden bg-gradient-to-br primary to-secondary" style="border-radius: var(--radius, rounded-2xl);">
-            <svg class="absolute inset-0 w-full h-full" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
-              <rect width="400" height="400" fill="url(#grad)"/>
-              <defs>
-                <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
-                  <stop offset="0%" stop-color="#1e4d2b"/>
-                  <stop offset="100%" stop-color="#2d6a4f"/>
-                </linearGradient>
-              </defs>
-              <g transform="translate(40, 40)">
-                <circle cx="150" cy="150" r="80" fill="white" opacity="0.3"/>
-                <circle cx="250" cy="150" r="80" fill="white" opacity="0.3"/>
-                <circle cx="150" cy="250" r="80" fill="white" opacity="0.3"/>
-                <circle cx="250" cy="250" r="80" fill="white" opacity="0.3"/>
-                <path d="M100 200 Q200 100 300 200 Q200 300 100 200" stroke="white" stroke-width="1" fill="none" opacity="0.5"/>
-                <text x="200" y="200" text-anchor="middle" fill="white" font-family="Fraunces, serif" font-size="60" opacity="0.6">SG</text>
-              </g>
+        <div class="text-center">
+          <p
+            class="inline-flex items-center rounded-md bg-primary/10 text-sm text-primary font-medium mb-4"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              class="mr-1"
+            >
+              <path d="M12 2v4l2 5h-4l-2 5v4h6v-4h4v-5h-2.8l-2.3-3.5a1.995 1.995 0 0 0-1.6-.5H12" />
             </svg>
+            Our Story
+          </p>
+
+          <h2
+            class="text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight leading-none mb-6"
+            style="font-family: 'Outfit', sans-serif;"
+          >
+            Compassionate Care<br />
+            Closer to Home
+          </h2>
+
+          <p
+            class="text-lg md:text-xl text-slate-600 max-w-2xl mx-auto mb-8 leading-relaxed"
+          >
+            At Sadvichar General Hospital and Nursing Home, we are dedicated to
+            providing comprehensive healthcare with empathy, integrity, and
+            excellence. Our mission is to deliver compassionate care that
+            prioritizes your well-being at every stage of life.
+          </p>
+
+          <div class="flex flex-col sm:flex-row gap-3 justify-center">
+            <a
+              href="services.html"
+              class="inline-flex items-center rounded-md bg-primary px-5 py-3 text-sm font-medium text-white hover:bg-secondary transition-colors"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.5"
+                class="mr-2"
+              >
+                <path d="M12 5v14M5 12h14" />
+              </svg>
+              Explore Services
+            </a>
+            <a
+              href="contact.html"
+              class="inline-flex items-center rounded-md border-2 border-primary px-5 py-3 text-sm font-medium text-primary hover:bg-primary/10 transition-colors"
+            >
+              Get in Touch
+            </a>
           </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ========================= BUSINESS STORY ========================= -->
-  <section class="py-20 bg-surface">
-    <div class="max-w-7xl mx-auto px-6">
-      <div class="grid lg:grid-cols-2 gap-8 items-start">
-        <div>
-          <p class="text-accent text-sm font-medium uppercase tracking-wider mb-4">Our Story</p>
-          <h2 class="text-4xl md:text-5xl font-bold leading-tight tracking-tight" style="font-family: 'Fraunces', serif;">
-            Rooted in Community, Driven by Compassion
-          </h2>
-          <p class="mt-4 text-lg text-slate-700 leading-relaxed">
-            Sadvichar General Hospital and Nursing Home was founded with a simple mission: to bring quality healthcare closer to every home in Bhavnagar. Since our establishment, we have remained steadfast in our commitment to provide compassionate, accessible, and comprehensive medical services to all age groups.
-          </p>
-          <p class="mt-4 text-lg text-slate-700 leading-relaxed">
-            From our humble beginnings, we have grown alongside the community we serve. Every member of our team shares the same dedication to patient wellbeing that drives our institution forward. We believe that quality healthcare should never be a luxury, but a fundamental right accessible to all.
-          </p>
-        </div>
-
-        <div class="space-y-6">
+    <!-- ========================== BUSINESS STORY ========================== -->
+    <section
+      class="py-20 md:py-24 bg-surface"
+    >
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="grid lg:grid-cols-2 gap-12 items-center">
           <div>
-            <p class="text-accent text-sm font-medium uppercase tracking-wider mb-3">Our Mission</p>
-            <ul class="list-disc pl-5 space-y-3 text-slate-700">
-              <li>Provide comprehensive healthcare with empathy and dignity</li>
-              <li>Ensure accessible services for all age groups</li>
-              <li>Maintain the highest standards of medical care and hygiene</li>
-              <li>Build lasting trust with every patient interaction</li>
+            <p
+              class="inline-flex items-center rounded-md bg-primary/10 text-sm text-primary font-medium mb-6"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                class="mr-1"
+              >
+                <path d="M12 2v4l2 5h-4l-2 5v4h6v-4h4v-5h-2.8l-2.3-3.5a1.995 1.995 0 0 0-1.6-.5H12" />
+              </svg>
+              Our Story
+            </p>
+
+            <h3
+              class="text-3xl md:text-4xl font-bold tracking-tight mb-6"
+              style="font-family: 'Outfit', sans-serif;"
+            >
+              Healing with Heart Since 2010
+            </h3>
+
+            <p
+              class="text-base md:text-lg text-slate-600 leading-relaxed mb-6"
+            >
+              Sadvichar General Hospital and Nursing Home has been serving the
+              Bhavnagar community with dedication and compassion since 2010.
+              From our humble beginnings, we have grown into a trusted healthcare
+              provider, committed to delivering quality medical services with
+              integrity and empathy.
+            </p>
+
+            <blockquote
+              class="mt-8 p-6 rounded-2xl bg-primary/5 border-l-4 border-primary"
+            >
+              <p
+                class="text-base md:text-lg text-slate-700 italic leading-relaxed"
+              >
+                "Our patients are not just cases—they are part of our extended
+                family. Every smile recovered, every life touched, reaffirms our
+                commitment to serve with compassion and excellence."
+              </p>
+            </blockquote>
+          </div>
+
+          <div class="relative pt-6">
+            <!-- Story illustration -->
+            <div
+              class="relative rounded-2xl overflow-hidden bg-gradient-to-br from-primary to-secondary"
+            >
+              <div
+                class="absolute -inset-2 bg-gradient-to-tr from-transparent via-white/20 to-transparent"
+              ></div>
+              <svg
+                class="w-full h-full object-cover"
+                width="560"
+                height="400"
+                viewBox="0 0 560 400"
+                aria-hidden="true"
+              >
+                <path
+                  d="M0 0h560v400H0V0zm280-80c-55 0-100 45-100 100v200c0 55 45 100 100 100s100-45 100-100v-200c0-55-45-100-100-100zM160 280c0-45 36-81 80-81s80 36 80 81-35 81-80 81S115 325 160 280z"
+                  fill="#1e3a5f"
+                />
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================== MISSION & VALUES ========================== -->
+    <section
+      class="py-20 md:py-24 bg-white"
+    >
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="grid lg:grid-cols-2 gap-12 items-center">
+          <div>
+            <p
+              class="inline-flex items-center rounded-md bg-secondary/10 text-sm text-secondary font-medium mb-6"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                class="mr-1"
+              >
+                <circle cx="12" cy="12" r="10" />
+                <polyline points="12 6 18 12 12 18" />
+              </svg>
+              Our Mission
+            </p>
+
+            <h3
+              class="text-3xl md:text-4xl font-bold tracking-tight mb-6"
+              style="font-family: 'Outfit', sans-serif;"
+            >
+              Patient-Centered Care
+            </h3>
+
+            <p
+              class="text-base md:text-lg text-slate-600 leading-relaxed mb-6"
+            >
+              Our mission is simple yet profound: to provide compassionate,
+              accessible, and comprehensive healthcare that puts patients first.
+              We believe in treating the whole person, not just symptoms, and in
+              building lasting relationships based on trust and respect.
+            </p>
+
+            <ul class="space-y-3 text-base md:text-lg text-slate-600">
+              <li class="flex items-start">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  class="mt-1 flex-shrink-0 text-primary"
+                >
+                  <path d="M12 2v4l2 5h-4l-2 5v4h6v-4h4v-5h-2.8l-2.3-3.5a1.995 1.995 0 0 0-1.6-.5H12" />
+                </svg>
+                <span>Holistic health management under one roof</span>
+              </li>
+              <li class="flex items-start">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  class="mt-1 flex-shrink-0 text-primary"
+                >
+                  <path d="M12 2v4l2 5h-4l-2 5v4h6v-4h4v-5h-2.8l-2.3-3.5a1.995 1.995 0 0 0-1.6-.5H12" />
+                </svg>
+                <span>
+                  24/7 immediate medical attention for critical situations
+                </span>
+              </li>
+              <li class="flex items-start">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  class="mt-1 flex-shrink-0 text-primary"
+                >
+                  <path d="M12 2v4l2 5h-4l-2 5v4h6v-4h4v-5h-2.8l-2.3-3.5a1.995 1.995 0 0 0-1.6-.5H12" />
+                </svg>
+                <span>
+                  Pre-natal checkups to pediatric wellness and vaccinations
+                </span>
+              </li>
             </ul>
           </div>
+
+          <div class="relative pt-6">
+            <div
+              class="grid grid-cols-2 gap-4 rounded-2xl bg-secondary/5 p-6"
+            >
+              <div
+                class="flex items-center justify-center rounded-xl bg-primary p-3"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="32"
+                  height="32"
+                  viewBox="0 0 32 32"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                >
+                  <rect width="32" height="32" rx="4" fill="none" />
+                  <circle cx="6" cy="6" r="4" fill="#e87d2e" />
+                  <circle cx="26" cy="6" r="4" fill="#e87d2e" />
+                  <circle cx="6" cy="26" r="4" fill="#e87d2e" />
+                  <circle cx="26" cy="26" r="4" fill="#e87d2e" />
+                </svg>
+              </div>
+              <div>
+                <h4
+                  class="font-medium text-slate-900"
+                  style="font-family: 'Outfit', sans-serif;"
+                >
+                  Comprehensive Services
+                </h4>
+                <p
+                  class="text-sm text-slate-500 leading-relaxed"
+                >
+                  From general medicine to emergency care, diagnostics to
+                  nursing home services—we offer complete healthcare solutions.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================== HYGIENE & QUALITY GRID ========================== -->
+    <section
+      class="py-20 md:py-24 bg-slate-50"
+    >
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="text-center mb-12">
+          <p
+            class="inline-flex items-center rounded-md bg-primary/10 text-sm text-primary font-medium mb-4"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              class="mr-1"
+            >
+              <path d="M12 2v4l2 5h-4l-2 5v4h6v-4h4v-5h-2.8l-2.3-3.5a1.995 1.995 0 0 0-1.6-.5H12" />
+            </svg>
+            Hygiene, Quality & Craftsmanship
+          </p>
+
+          <h3
+            class="text-3xl font-bold tracking-tight mb-4"
+            style="font-family: 'Outfit', sans-serif;"
+          >
+            Standards You Can Trust
+          </h3>
+
+          <p
+            class="text-base text-slate-600 max-w-2xl mx-auto"
+          >
+            We maintain rigorous standards across every aspect of care delivery,
+            ensuring safety, cleanliness, and excellence in everything we do.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          <!-- Card 1 -->
+          <div
+            class="group rounded-2xl bg-white p-6 hover:shadow-xl transition-shadow duration-300"
+          >
+            <div class="h-12 flex items-center justify-center rounded-xl bg-primary/5 mb-4">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path d="M12 22s8-4 8-10V4l-8-3-8 3v7c0 6 8 10 8 10z" />
+                <path d="M9 10a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v5a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1v-5z" />
+              </svg>
+            </div>
+            <h4
+              class="font-medium text-slate-900 mb-2"
+              style="font-family: 'Outfit', sans-serif;"
+            >
+              Sterile Environment
+            </h4>
+            <p
+              class="text-sm text-slate-500 leading-relaxed"
+            >
+              All treatment areas maintain stringent sterilization protocols and
+              regular cleaning schedules to ensure patient safety.
+            </p>
+          </div>
+
+          <!-- Card 2 -->
+          <div
+            class="group rounded-2xl bg-white p-6 hover:shadow-xl transition-shadow duration-300"
+          >
+            <div class="h-12 flex items-center justify-center rounded-xl bg-primary/5 mb-4">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path d="M12 22s8-4 8-10V4l-8-3-8 3v7c0 6 8 10 8 10z" />
+                <path d="M9 10a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v5a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1v-5z" />
+              </svg>
+            </div>
+            <h4
+              class="font-medium text-slate-900 mb-2"
+              style="font-family: 'Outfit', sans-serif;"
+            >
+              Quality Assurance
+            </h4>
+            <p
+              class="text-sm text-slate-500 leading-relaxed"
+            >
+              Continuous monitoring and quality checks across all departments
+              ensure consistent standards of care.
+            </p>
+          </div>
+
+          <!-- Card 3 -->
+          <div
+            class="group rounded-2xl bg-white p-6 hover:shadow-xl transition-shadow duration-300"
+          >
+            <div class="h-12 flex items-center justify-center rounded-xl bg-primary/5 mb-4">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path d="M12 22s8-4 8-10V4l-8-3-8 3v7c0 6 8 10 8 10z" />
+                <path d="M9 10a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v5a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1v-5z" />
+              </svg>
+            </div>
+            <h4
+              class="font-medium text-slate-900 mb-2"
+              style="font-family: 'Outfit', sans-serif;"
+            >
+              Compassionate Care
+            </h4>
+            <p
+              class="text-sm text-slate-500 leading-relaxed"
+            >
+              Every interaction is grounded in empathy, respect, and genuine
+              concern for patient well-being.
+            </p>
+          </div>
+
+          <!-- Card 4 -->
+          <div
+            class="group rounded-2xl bg-white p-6 hover:shadow-xl transition-shadow duration-300"
+          >
+            <div class="h-12 flex items-center justify-center rounded-xl bg-primary/5 mb-4">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path d="M12 22s8-4 8-10V4l-8-3-8 3v7c0 6 8 10 8 10z" />
+                <path d="M9 10a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v5a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1v-5z" />
+              </svg>
+            </div>
+            <h4
+              class="font-medium text-slate-900 mb-2"
+              style="font-family: 'Outfit', sans-serif;"
+            >
+              Patient-Centric Approach
+            </h4>
+            <p
+              class="text-sm text-slate-500 leading-relaxed"
+            >
+              Treatment plans are personalized to each patient's unique needs and
+              preferences.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================== TEAM & FACILITY OVERVIEW ========================== -->
+    <section
+      class="py-20 md:py-24 bg-white"
+    >
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="text-center mb-12">
+          <p
+            class="inline-flex items-center rounded-md bg-secondary/10 text-sm text-secondary font-medium mb-4"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              class="mr-1"
+            >
+              <circle cx="12" cy="12" r="10" />
+              <polyline points="12 6 18 12 12 18" />
+            </svg>
+            Our Team & Facilities
+          </p>
+
+          <h3
+            class="text-3xl font-bold tracking-tight mb-4"
+            style="font-family: 'Outfit', sans-serif;"
+          >
+              Dedicated Professionals
+          </h3>
+
+          <p
+            class="text-base text-slate-600 max-w-2xl mx-auto"
+          >
+            Our multidisciplinary team is committed to delivering exceptional
+            care with expertise and compassion.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-8">
+          <!-- Team Section -->
           <div>
-            <p class="text-accent text-sm font-medium uppercase tracking-wider mb-3">Our Tagline</p>
-            <p class="mt-2 italic text-lg font-medium text-primary" style="font-family: 'Fraunces', serif;">Compassionate care, closer to home</p>
+            <h4
+              class="font-semibold text-slate-900 mb-4"
+              style="font-family: 'Outfit', sans-serif;"
+            >
+              Our Multidisciplinary Team
+            </h4>
+
+            <p
+              class="text-base text-slate-600 leading-relaxed mb-6"
+            >
+              Sadvichar General Hospital and Nursing Home employs a dedicated
+              team of healthcare professionals who work collaboratively to provide
+              comprehensive care. Our team structure ensures that every patient
+              receives coordinated, personalized attention.
+            </p>
+
+            <div class="space-y-4">
+              <!-- Lead Specialist -->
+              <div
+                class="flex items-start rounded-xl bg-slate-50 p-5"
+              >
+                <div
+                  class="w-12 h-12 rounded-md bg-primary flex items-center justify-center flex-shrink-0"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="white"
+                    stroke-width="2"
+                  >
+                    <path d="M12 2v4l2 5h-4l-2 5v4h6v-4h4v-5h-2.8l-2.3-3.5a1.995 1.995 0 0 0-1.6-.5H12" />
+                  </svg>
+                </div>
+                <div class="ml-4 flex-1">
+                  <h5
+                    class="font-medium text-slate-900"
+                    style="font-family: 'Outfit', sans-serif;"
+                  >
+                    Lead Specialist
+                  </h5>
+                  <p
+                    class="text-sm text-slate-500"
+                  >
+                    Oversees clinical operations and patient care quality across
+                    all departments.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Client Care Team -->
+              <div
+                class="flex items-start rounded-xl bg-slate-50 p-5"
+              >
+                <div
+                  class="w-12 h-12 rounded-md bg-primary flex items-center justify-center flex-shrink-0"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="white"
+                    stroke-width="2"
+                  >
+                    <path d="M22 11.08V12a1 1 0 0 1-1 1h-7.91a1 1 0 0 1-.59-.31l-2.18-1.88a1 1 0 0 1-.37-.93l.89-2.34a1 1 0 0 1-.1-.93L7 19.91a1 1 0 0 1-.91-.23L5 15a1 1 0 0 1-.71-.5L3 10.55a4.97 4.97 0 0 1 .53-.95l4-4a1 1 0 0 1 1.06-.1l4.06 1.39a1 1 0 0 1 .98.69l1.78 5.33a1 1 0 0 1-.14.69h2a1 1 0 0 1 .69.16l1.78-5.33a1 1 0 0 1 .98-.69l4.06-1.39a4.96 4.96 0 0 1 .53.95l4 4a1 1 0 0 1 1.06.1l4.06-1.39a1 1 0 0 1 .98.69l1.78 5.33a1 1 0 0 1 .14.69l-.89 2.34a1 1 0 0 1-.37.93l-2.18 1.88a1 1 0 0 1-.59-.32H20" />
+                  </svg>
+                </div>
+                <div class="ml-4 flex-1">
+                  <h5
+                    class="font-medium text-slate-900"
+                    style="font-family: 'Outfit', sans-serif;"
+                  >
+                    Client Care Team
+                  </h5>
+                  <p
+                    class="text-sm text-slate-500"
+                  >
+                    Your first point of contact, ensuring smooth admissions,
+                    scheduling, and personalized service experience.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Operations -->
+              <div
+                class="flex items-start rounded-xl bg-slate-50 p-5"
+              >
+                <div
+                  class="w-12 h-12 rounded-md bg-primary flex items-center justify-center flex-shrink-0"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="white"
+                    stroke-width="2"
+                  >
+                    <path d="M12 22s8-4 8-10V4l-8-3-8 3v7c0 6 8 10 8 10z" />
+                    <path d="M9 10a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v5a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1v-5z" />
+                  </svg>
+                </div>
+                <div class="ml-4 flex-1">
+                  <h5
+                    class="font-medium text-slate-900"
+                    style="font-family: 'Outfit', sans-serif;"
+                  >
+                    Operations
+                  </h5>
+                  <p
+                    class="text-sm text-slate-500"
+                  >
+                    Manages facility resources, scheduling, and ensures seamless
+                    day-to-day functioning of all services.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Facility Overview -->
+          <div>
+            <h4
+              class="font-semibold text-slate-900 mb-4"
+              style="font-family: 'Outfit', sans-serif;"
+            >
+              Facility Overview
+            </h4>
+
+            <p
+              class="text-base text-slate-600 leading-relaxed mb-6"
+            >
+              Our purpose-built facility is designed with patient comfort,
+              accessibility, and clinical excellence in mind.
+            </p>
+
+            <dl class="space-y-3 text-sm text-slate-600">
+              <div class="flex">
+                <dt
+                  class="w-24 font-medium text-slate-900 shrink-0"
+                  style="font-family: 'Outfit', sans-serif;"
+                >
+                  Beds Capacity
+                </dt>
+                <dd class="flex-1">24+ beds including general and special care</dd>
+              </div>
+              <div class="flex">
+                <dt
+                  class="w-24 font-medium text-slate-900 shrink-0"
+                  style="font-family: 'Outfit', sans-serif;"
+                >
+                  Operating Theatres
+                </dt>
+                <dd class="flex-1">3 modular OTs with modern equipment</dd>
+              </div>
+              <div class="flex">
+                <dt
+                  class="w-24 font-medium text-slate-900 shrink-0"
+                  style="font-family: 'Outfit', sans-serif;"
+                >
+                  Diagnostics Suite
+                </dt>
+                <dd class="flex-1">In-house pathology and imaging services</dd>
+              </div>
+              <div class="flex">
+                <dt
+                  class="w-24 font-medium text-slate-900 shrink-0"
+                  style="font-family: 'Outfit', sans-serif;"
+                >
+                  Emergency Area
+                </dt>
+                <dd class="flex-1">24/7 emergency response with rapid stabilization</dd>
+              </div>
+            </dl>
           </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ========================= STANDARDS GRID ========================= -->
-  <section class="py-20">
-    <div class="max-w-7xl mx-auto px-6">
-      <div class="text-center mb-12">
-        <p class="text-accent text-sm font-medium uppercase tracking-wider mb-4">Quality Standards</p>
-        <h2 class="text-4xl md:text-5xl font-bold leading-tight tracking-tight" style="font-family: 'Fraunces', serif;">
-          Hygiene, Quality &amp; Craftsmanship
-        </h2>
-      </div>
-
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-        <!-- Card 1 -->
-        <article class="group border rounded-2xl p-6 bg-white hover:shadow-lg transition-shadow duration-300">
-          <div class="w-12 h-12 rounded-xl flex items-center justify-center mb-4 group-hover:bg-primary/10 transition-colors" style="border-radius: var(--radius, rounded-2xl);">
-            <svg class="w-6 h-6 text-primary" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+    <!-- ========================== CTA SECTION ========================== -->
+    <section
+      class="py-24 md:py-32 bg-gradient-to-b from-primary via-secondary to-primary bg-fixed"
+    >
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="text-center">
+          <p
+            class="inline-flex items-center rounded-md bg-primary/10 text-sm text-primary font-medium mb-4"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              class="mr-1"
+            >
+              <path d="M12 2v4l2 5h-4l-2 5v4h6v-4h4v-5h-2.8l-2.3-3.5a1.995 1.995 0 0 0-1.6-.5H12" />
             </svg>
-          </div>
-          <h3 class="text-xl font-semibold mb-2" style="font-family: 'Fraunces', serif;">Clinical Excellence</h3>
-          <p class="text-slate-600 text-sm leading-relaxed">
-            Evidence-based practices and continuous quality improvement drive every treatment decision.
+            Ready to Begin Your Journey?
           </p>
-        </article>
 
-        <!-- Card 2 -->
-        <article class="group border rounded-2xl p-6 bg-white hover:shadow-lg transition-shadow duration-300">
-          <div class="w-12 h-12 rounded-xl flex items-center justify-center mb-4 group-hover:bg-primary/10 transition-colors" style="border-radius: var(--radius, rounded-2xl);">
-            <svg class="w-6 h-6 text-primary" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
-            </svg>
-          </div>
-          <h3 class="text-xl font-semibold mb-2" style="font-family: 'Fraunces', serif;">Patient Safety</h3>
-          <p class="text-slate-600 text-sm leading-relaxed">
-            Rigorous protocols and sterile environments protect every patient we serve.
+          <h3
+            class="text-4xl md:text-5xl font-bold tracking-tight mb-6"
+            style="font-family: 'Outfit', sans-serif;"
+          >
+            Take the First Step Toward Better Health
+          </h3>
+
+          <p
+            class="text-lg text-slate-600 max-w-2xl mx-auto mb-8"
+          >
+            Whether you need immediate medical attention, routine checkups, or
+            long-term care, our team is here to help. Book an appointment today
+            and experience compassionate care close to home.
           </p>
-        </article>
 
-        <!-- Card 3 -->
-        <article class="group border rounded-2xl p-6 bg-white hover:shadow-lg transition-shadow duration-300">
-          <div class="w-12 h-12 rounded-xl flex items-center justify-center mb-4 group-hover:bg-primary/10 transition-colors" style="border-radius: var(--radius, rounded-2xl);">
-            <svg class="w-6 h-6 text-primary" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
-            </svg>
-          </div>
-          <h3 class="text-xl font-semibold mb-2" style="font-family: 'Fraunces', serif;">Trusted Care</h3>
-          <p class="text-slate-600 text-sm leading-relaxed">
-            674+ patients trust us with their health journey, reflected in our 4.7-star rating.
-          </p>
-        </article>
-
-        <!-- Card 4 (if needed) -->
-        <article class="group border rounded-2xl p-6 bg-white hover:shadow-lg transition-shadow duration-300">
-          <div class="w-12 h-12 rounded-xl flex items-center justify-center mb-4 group-hover:bg-primary/10 transition-colors" style="border-radius: var(--radius, rounded-2xl);">
-            <svg class="w-6 h-6 text-primary" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
-            </svg>
-          </div>
-          <h3 class="text-xl font-semibold mb-2" style="font-family: 'Fraunces', serif;">Community Care</h3>
-          <p class="text-slate-600 text-sm leading-relaxed">
-            Local roots, global standards — serving Bhavnagar with dedication since establishment.
-          </p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- ========================= TEAM & FACILITY OVERVIEW ========================= -->
-  <section class="py-20 bg-surface">
-    <div class="max-w-7xl mx-auto px-6">
-      <div class="text-center mb-12">
-        <p class="text-accent text-sm font-medium uppercase tracking-wider mb-4">Our Team &amp; Facilities</p>
-        <h2 class="text-4xl md:text-5xl font-bold leading-tight tracking-tight" style="font-family: 'Fraunces', serif;">
-          Caring for You, Every Step of the Way
-        </h2>
-      </div>
-
-      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-        <!-- Facility Card 1 -->
-        <div class="group border rounded-2xl p-6 bg-white hover:shadow-lg transition-shadow duration-300">
-          <div class="w-14 h-14 rounded-2xl flex items-center justify-center mb-4 group-hover:bg-primary/5 transition-colors" style="border-radius: var(--radius, rounded-2xl);">
-            <svg class="w-7 h-7 text-primary" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M12 2L15 21H9L12 2ZM17 7H9.83l-1.42 1.42M7 17v2h10v-2M7 7h10l.66 6H3l.66-6Z"/>
-            </svg>
-          </div>
-          <h3 class="text-xl font-semibold mb-2" style="font-family: 'Fraunces', serif;">Modern Facilities</h3>
-          <p class="text-slate-600 text-sm leading-relaxed">
-            Advanced medical technology and comfortable patient environments designed for healing.
-          </p>
-        </div>
-
-        <!-- Facility Card 2 -->
-        <div class="group border rounded-2xl p-6 bg-white hover:shadow-lg transition-shadow duration-300">
-          <div class="w-14 h-14 rounded-2xl flex items-center justify-center mb-4 group-hover:bg-primary/5 transition-colors" style="border-radius: var(--radius, rounded-2xl);">
-            <svg class="w-7 h-7 text-primary" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M12 2L15 21H9L12 2ZM17 7H9.83l-1.42 1.42M7 17v2h10v-2M7 7h10l.66 6H3l.66-6Z"/>
-            </svg>
-          </div>
-          <h3 class="text-xl font-semibold mb-2" style="font-family: 'Fraunces', serif;">Residential Care</h3>
-          <p class="text-slate-600 text-sm leading-relaxed">
-            Comfortable long-term and short-term residential care with dedicated nursing support for seniors.
-          </p>
-        </div>
-
-        <!-- Facility Card 3 -->
-        <div class="group border rounded-2xl p-6 bg-white hover:shadow-lg transition-shadow duration-300">
-          <div class="w-14 h-14 rounded-2xl flex items-center justify-center mb-4 group-hover:bg-primary/5 transition-colors" style="border-radius: var(--radius, rounded-2xl);">
-            <svg class="w-7 h-7 text-primary" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M12 2L15 21H9L12 2ZM17 7H9.83l-1.42 1.42M7 17v2h10v-2M7 7h10l.66 6H3l.66-6Z"/>
-            </svg>
-          </div>
-          <h3 class="text-xl font-semibold mb-2" style="font-family: 'Fraunces', serif;">Client Care Team</h3>
-          <p class="text-slate-600 text-sm leading-relaxed">
-            Dedicated professionals ensuring every patient feels welcomed, supported, and valued throughout their visit.
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ========================= CTA SECTION ========================= -->
-  <section class="py-24 bg-gradient-to-b from-primary to-secondary text-white">
-    <div class="max-w-7xl mx-auto px-6">
-      <div class="text-center">
-        <p class="text-accent text-sm font-medium uppercase tracking-wider mb-4">Get In Touch</p>
-        <h2 class="text-4xl md:text-5xl font-bold leading-tight tracking-tight" style="font-family: 'Fraunces', serif;">
-          Let's Care for Your Health Together
-        </h2>
-        <p class="mt-6 text-opacity-90 max-w-2xl mx-auto text-lg leading-relaxed">
-          Have questions or ready to schedule a visit? Our team is here to help you take the next step toward better health.
-        </p>
-        <div class="mt-8 flex flex-wrap justify-center gap-4">
-          <a href="services.html" class="inline-flex items-center gap-2 px-6 py-3 border border-white/20 rounded-full bg-opacity-20 text-white text-sm font-medium hover:bg-opacity-30 transition">
-            Explore Our Services
-            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M5 12h14M12 5l7 7-7 7"/>
-            </svg>
-          </a>
-          <a href="contact.html" class="inline-flex items-center gap-2 px-6 py-3 border border-white rounded-full bg-white text-primary text-sm font-medium hover:bg-slate-200 transition">
-            Book a Visit
-            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16.53 16.53 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
-            </svg>
-          </a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ========================= IDENTICAL FOOTER ========================= -->
-  <footer class="bg-slate-900 text-slate-300">
-    <div class="max-w-7xl mx-auto px-6 py-12">
-      <div class="grid grid-cols-1 lg:grid-cols-5 gap-8 mb-12">
-        <!-- Brand -->
-        <div class="lg:col-span-2">
-          <div class="flex items-center gap-3 mb-4">
-            <!-- Inline SVG Brand Mark Footer -->
-            <svg class="h-6 w-6" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M12 2L15 21H9L12 2ZM17 7H9.83l-1.42 1.42M7 17v2h10v-2M7 7h10l.66 6H3l.66-6Z"/>
-            </svg>
-            <span class="text-xl font-bold tracking-tight" style="font-family: 'Fraunces', serif;">Sadvichar General Hospital</span>
-          </div>
-          <p class="text-slate-400 text-sm leading-relaxed">
-            Compassionate care closer to home. Providing comprehensive healthcare services with empathy and dignity for the Bhavnagar community.
-          </p>
-        </div>
-
-        <!-- Quick Links -->
-        <div>
-          <h4 class="font-semibold mb-4" style="font-family: 'Fraunces', serif;">Quick Links</h4>
-          <ul class="space-y-3 text-slate-400 hover:text-primary transition-colors">
-            <li><a href="index.html" class="transition">Home</a></li>
-            <li><a href="about.html" class="transition">About</a></li>
-            <li><a href="services.html" class="transition">Services</a></li>
-            <li><a href="reviews.html" class="transition">Reviews</a></li>
-            <li><a href="contact.html" class="transition">Contact</a></li>
-          </ul>
-        </div>
-
-        <!-- Contact Info -->
-        <div>
-          <h4 class="font-semibold mb-4" style="font-family: 'Fraunces', serif;">Contact Information</h4>
-          <p class="text-slate-400 text-sm leading-relaxed">
-            Leela Circle, Shree alekh, complex, Bhavnagar - Sidsar Rd,<br>
-            Bhavnagar, Gujarat 364002
-          </p>
-          <p class="mt-3 text-slate-400 text-sm">
-            <a href="tel:098255 15757" class="transition">098255 15757</a>
-          </p>
-          <p class="mt-2 text-slate-400 text-sm">
-            Mon - Sat: By Appointment / Call for Hours
-          </p>
-        </div>
-
-        <!-- Social -->
-        <div>
-          <h4 class="font-semibold mb-4" style="font-family: 'Fraunces', serif;">Follow Us</h4>
-          <div class="flex gap-3">
-            <!-- Placeholder social links -->
-            <a href="#" class="w-8 h-8 rounded-full bg-slate-700 flex items-center justify-center text-slate-400 hover:text-accent transition" aria-label="Facebook">
-              F
+          <div class="flex flex-col sm:flex-row gap-4 justify-center">
+            <a
+              href="services.html"
+              class="inline-flex items-center rounded-md bg-white px-6 py-3 text-sm font-medium text-primary hover:bg-primary/10 transition-colors"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.5"
+                class="mr-2"
+              >
+                <path d="M12 5v14M5 12h14" />
+              </svg>
+              Explore Our Services
             </a>
-            <a href="#" class="w-8 h-8 rounded-full bg-slate-700 flex items-center justify-center text-slate-400 hover:text-accent transition" aria-label="Instagram">
-              I
-            </a>
-            <a href="#" class="w-8 h-8 rounded-full bg-slate-700 flex items-center justify-center text-slate-400 hover:text-accent transition" aria-label="Twitter">
-              T
+            <a
+              href="contact.html"
+              class="inline-flex items-center rounded-md bg-white px-6 py-3 text-sm font-medium text-white hover:bg-primary/90 transition-colors"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                class="mr-2"
+              >
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.32 8.08 8.08 0 0 0 1.16 4.89 2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63 3.07A19.5 19.5 0 0 1 2 8v-3m9.91-.02a7 7 0 0 0-1.4-8.94L2 5M2 10l7 6 7-6M2 15l7 6 7-6" />
+              </svg>
+              Book a Visit
             </a>
           </div>
         </div>
       </div>
+    </section>
 
-      <!-- Copyright -->
-      <div class="pt-8 border-t border-slate-700 text-center text-slate-500 text-sm">
-        <p>2024 Sadvichar General Hospital and Nursing Home. All rights reserved.</p>
+    <!-- ========================== FLOATING WHATSAPP ========================== -->
+    <a
+      href="https://wa.me/919825515757"
+      class="fixed bottom-6 right-6 z-50 flex items-center gap-2 rounded-full bg-green-500 p-3 hover:bg-green-600 transition-colors shadow-lg shadow-slate-900/5"
+      target="_blank"
+      aria-label="WhatsApp us"
+    >
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        width="24"
+        height="24"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="white"
+        stroke-width="2"
+      >
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.32 8.08 8.08 0 0 0 1.16 4.89 2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63 3.07A19.5 19.5 0 0 1 2 8v-3m9.91-.02a7 7 0 0 0-1.4-8.94L2 5M2 10l7 6 7-6M2 15l7 6 7-6" />
+      </svg>
+      <span>WhatsApp</span>
+    </a>
+
+    <!-- ========================== FOOTER ========================== -->
+    <footer
+      class="bg-slate-900 text-slate-400 py-16 md:py-20 border-t border-slate-800"
+    >
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="grid md:grid-cols-2 gap-12">
+          <!-- Brand & Summary -->
+          <div class="md:col-span-1">
+            <div class="flex items-center gap-3 mb-6">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="32"
+                height="32"
+                viewBox="0 0 32 32"
+                fill="#1e3a5f"
+              >
+                <rect width="32" height="32" rx="8" fill="#1e3a5f" />
+                <path
+                  d="M6 10h20v4H6zM6 18h20v4H6zM6 26h20v4H6z"
+                  fill="#e87d2e"
+                />
+              </svg>
+              <span
+                class="text-xl font-bold"
+                style="font-family: 'Outfit', sans-serif;"
+              >
+                Sadvichar General Hospital
+              </span>
+            </div>
+
+            <p
+              class="text-sm text-slate-500 leading-relaxed"
+            >
+              Compassionate care closer to home since 2010. We are dedicated to
+              providing comprehensive healthcare with empathy, integrity, and
+              excellence for the entire family.
+            </p>
+
+            <div class="mt-6 space-y-3 text-sm">
+              <p class="flex items-center gap-2">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path
+                    d="M16 7a4 4 0 0 1-8 0 4 4 0 0 0 8 0z"
+                  />
+                  <line x1="12" y1="13" x2="12" y2="17" />
+                  <line x1="12" y1="15" x2="20" y2="15" />
+                </svg>
+                Leela Circle, Shree alekh, complex, Bhavnagar - Sidsar Rd, Bhavnagar, Gujarat 364002
+              </p>
+              <p class="flex items-center gap-2">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.32 8.08 8.08 0 0 0 1.16 4.89 2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63 3.07A19.5 19.5 0 0 1 2 8v-3m9.91-.02a7 7 0 0 0-1.4-8.94L2 5M2 10l7 6 7-6M2 15l7 6 7-6" />
+                </svg>
+                098255 15757
+              </p>
+              <p class="flex items-center gap-2">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <circle cx="12" cy="12" r="10" />
+                  <polyline points="12 6 18 12 12 18" />
+                </svg>
+                Mon - Sat: By Appointment
+              </p>
+            </div>
+          </div>
+
+          <!-- Quick Links -->
+          <div>
+            <h5
+              class="font-medium text-slate-200 mb-4"
+              style="font-family: 'Outfit', sans-serif;"
+            >
+              Quick Links
+            </h5>
+
+            <nav class="space-y-3">
+              <a
+                href="index.html"
+                class="hover:text-slate-100 transition-colors"
+              >Home</a>
+              <a
+                href="about.html"
+                class="hover:text-slate-100 transition-colors"
+              >About</a>
+              <a
+                href="services.html"
+                class="hover:text-slate-100 transition-colors"
+              >Services</a>
+              <a
+                href="reviews.html"
+                class="hover:text-slate-100 transition-colors"
+              >Reviews</a>
+              <a
+                href="contact.html"
+                class="hover:text-slate-100 transition-colors"
+              >Contact</a>
+            </nav>
+          </div>
+        </div>
+
+        <!-- Copyright -->
+        <div
+          class="mt-12 pt-12 border-t border-slate-800 text-center text-slate-500 text-sm"
+        >
+          <p>
+            &copy; 2024 Sadvichar General Hospital and Nursing Home. All rights
+            reserved.
+          </p>
+        </div>
       </div>
-    </div>
-  </footer>
+    </footer>
 
-  <!-- ========================= WHATSAPP BUTTON ========================= -->
-  <a href="https://wa.me/919825515757" class="fixed bottom-6 right-6 z-50 flex items-center gap-2 bg-green-500 text-white p-3 rounded-full hover:bg-green-600 transition shadow-lg shadow-slate-900/5" aria-label="WhatsApp">
-    <svg class="h-5 w-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16.53 16.53 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
-    </svg>
-    WhatsApp
-  </a>
+    <!-- ========================== SCRIPTS ========================== -->
+    <script>
+      // Mobile menu toggle
+      const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+      const mobileMenu = document.getElementById('mobileMenu');
+      const mobileCloseBtn = document.getElementById('mobileCloseBtn');
 
-  <!-- ========================= MORE MICRO-INTERACTIONS SCRIPT ========================= -->
-  <script>
-    // Mobile menu toggle
-    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
-    const mobileCloseBtn = document.getElementById('mobileCloseBtn');
-    const mobileDrawer = document.getElementById('mobileDrawer');
+      if (mobileMenuBtn && mobileMenu) {
+        mobileMenuBtn.addEventListener('click', () => {
+          mobileMenu.classList.remove('translate-x-full');
+          mobileMenu.classList.add('translate-x-0');
+          mobileMenu.setAttribute('aria-expanded', 'true');
+        });
+      }
 
-    if (mobileMenuBtn && mobileDrawer) {
-      mobileMenuBtn.addEventListener('click', () => {
-        mobileDrawer.classList.remove('translate-x-full');
-        mobileDrawer.classList.add('translate-x-0');
+      if (mobileCloseBtn && mobileMenu) {
+        mobileCloseBtn.addEventListener('click', () => {
+          mobileMenu.classList.add('translate-x-full');
+          mobileMenu.classList.remove('translate-x-0');
+          mobileMenu.setAttribute('aria-expanded', 'false');
+        });
+      }
+    </script>
+
+    <script>
+      // IntersectionObserver for scroll reveal
+      document.addEventListener('DOMContentLoaded', () => {
+        const observerOptions = {
+          root: null,
+          rootMargin: '0px',
+          threshold: 0.1,
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.style.opacity = '1';
+              entry.target.style.transform = 'translateY(0)';
+            }
+          });
+        }, observerOptions);
+
+        // Observe all section content cards
+        document.querySelectorAll(
+          '.py-20 [class*="grid"] > *, .py-24 [class*="grid"] > *'
+        ).forEach((el) => {
+          el.style.opacity = '1';
+          el.style.transform = 'translateY(0)';
+          el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+          observer.observe(el);
+        });
       });
-    }
+    </script>
 
-    if (mobileCloseBtn && mobileDrawer) {
-      mobileCloseBtn.addEventListener('click', () => {
-        mobileDrawer.classList.add('translate-x-full');
-        mobileDrawer.classList.remove('translate-x-0');
-      });
-    }
-
-    // Close drawer on link click
-    const drawerLinks = mobileDrawer.querySelectorAll('a');
-    drawerLinks.forEach(link => {
-      link.addEventListener('click', () => {
-        mobileDrawer.classList.add('translate-x-full');
-        mobileDrawer.classList.remove('translate-x-0');
-      });
-    });
-
-    // IntersectionObserver reveal with fallback
-    const revealElements = document.querySelectorAll('.reveal');
-    
-    const revealObserver = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.style.opacity = '1';
-          entry.target.style.transform = 'translateY(0)';
-        }
-      });
-    }, {
-      threshold: 0.1,
-      rootMargin: '0px 0px -50px 0px'
-    });
-
-    revealElements.forEach(el => {
-      // Ensure visible by default if JS fails or element already in viewport
-      el.style.opacity = '1';
-      el.style.transform = 'translateY(0)';
-      el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
-      revealObserver.observe(el);
-    });
-  </script>
-</body>
+    <script>
+      // Floating WhatsApp button - already included in HTML
+      // No additional script needed as the link is static with correct digits
+    </script>
+  </body>
 </html>
